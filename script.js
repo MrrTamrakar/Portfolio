@@ -184,7 +184,7 @@ document.addEventListener("DOMContentLoaded", () => {
         kaji: {
             title: "Kaji Production",
             role: "Graphic Designer, Motion Designer & Video Editor",
-            timeline: "APR 2026 – Sep 2026",
+            timeline: "APR 2026 – SEP 2026",
             achievements: [
                 "Directing the creative visual identity for high-profile promotional campaigns.",
                 "Managing complex project timelines and technical pacing adjustments.",

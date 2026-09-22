@@ -5,33 +5,33 @@
     "skillsScope": "Personal Creative Portfolio",
     "shortOverview": "A organized showcase of independent design experiments, motion graphics reels, and branding concepts created outside of client work.",
     "companySection": {
-      "name": "My Creativity",
+      "name": "Self-Initiated Projects",
       "workTypeTag": "Self-Initiated Projects",
       "graphics": [
-        {"title": "Creative Design 1", "srcID": "Portfolio/Img/Mine/Mine1.png"},
-        {"title": "Creative Design 2", "srcID": "Portfolio/Img/Mine/Mine2.png"},
-        {"title": "Creative Design 3", "srcID": "Portfolio/Img/Mine/Mine3.png"},
-        {"title": "Creative Design 4", "srcID": "Portfolio/Img/Mine/Mine4.png"},
-        {"title": "Creative Design 5", "srcID": "Portfolio/Img/Mine/Mine5.png"},
-        {"title": "Creative Design 6", "srcID": "Portfolio/Img/Mine/Mine6.png"},
-        {"title": "Creative Design 7", "srcID": "Portfolio/Img/Mine/Mine7.png"},
-        {"title": "Creative Design 8", "srcID": "Portfolio/Img/Mine/Mine8.png"},
-        {"title": "Creative Design 9", "srcID": "Portfolio/Img/Mine/Mine9.png"},
-        {"title": "Creative Design 10", "srcID": "Portfolio/Img/Mine/Mine10.png"},
-        {"title": "Creative Design 11", "srcID": "Portfolio/Img/Mine/Mine11.png"},
-        {"title": "Creative Design 12", "srcID": "Portfolio/Img/Mine/Mine12.png"},
-        {"title": "Creative Design 13", "srcID": "Portfolio/Img/Mine/Mine13.png"},
-        {"title": "Creative Design 14", "srcID": "Portfolio/Img/Mine/Mine14.png"},
-        {"title": "Creative Design 15", "srcID": "Portfolio/Img/Mine/Mine15.png"},
-        {"title": "Creative Design 16", "srcID": "Portfolio/Img/Mine/Mine16.png"},
-        {"title": "Creative Design 17", "srcID": "Portfolio/Img/Mine/Mine17.png"},
-        {"title": "Creative Design 18", "srcID": "Portfolio/Img/Mine/Mine18.png"}
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine1.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine2.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine3.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine4.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Mine/Mine5.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine6.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine7.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine8.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine9.png"},
+        {"title": "Travel & Tourism", "srcID": "Portfolio/Img/Mine/Mine10.png"},
+        {"title": "Education Ads", "srcID": "Portfolio/Img/Mine/Mine11.png"},
+        {"title": "Offers & Deals", "srcID": "Portfolio/Img/Mine/Mine12.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Mine/Mine13.png"},
+        {"title": "Education Ads", "srcID": "Portfolio/Img/Mine/Mine14.png"},
+        {"title": "CFestive & Occasions", "srcID": "Portfolio/Img/Mine/Mine15.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine16.png"},
+        {"title": "Concept Work", "srcID": "Portfolio/Img/Mine/Mine17.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine18.png"}
       ],
       "videos": [],
       "motion": [
         {"title": "Google Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity1.mp4"},
-        {"title": "Esports Logo Reveal 1", "srcID": "Portfolio/Videos/Mycreativity2.mp4"},
-        {"title": "Esports Logo Reveal 2", "srcID": "Portfolio/Videos/Mycreativity3.mp4"},
+        {"title": "Esports Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity2.mp4"},
+        {"title": "Esports Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity3.mp4"},
         {"title": "Today Yogurt Reel", "srcID": "Portfolio/Videos/Mycreativity4.mp4"},
         {"title": "Orange Juice Reel", "srcID": "Portfolio/Videos/Mycreativity5.mp4"},
         {"title": "UHT Fresh Milk Reel", "srcID": "Portfolio/Videos/Mycreativity6.mp4"}
@@ -48,11 +48,11 @@
       "name": "Kaji Production",
       "workTypeTag": "Company Work",
       "graphics": [
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/Kaji1.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/Kaji2.png"}
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Kaji1.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Kaji2.png"}
       ],
       "videos": [
-        {"title": "2083 New Year Reel", "srcID": "Portfolio/Videos/Kaji.mp4"}
+        {"title": "Festive & Occasions Reel", "srcID": "Portfolio/Videos/Kaji.mp4"}
       ],
       "motion": []
     },
@@ -61,55 +61,55 @@
       "name": "Bennevis",
       "workTypeTag": "Client Campaign",
       "graphics": [
-        {"title": "Match Icecream Design", "srcID": "Portfolio/Img/Kaji/Bennevis1.png"},
-        {"title": "Match Icecream Design", "srcID": "Portfolio/Img/Kaji/Bennevis2.png"},
-        {"title": "Biscotti di Prato Cheesecake Design", "srcID": "Portfolio/Img/Kaji/Bennevis3.png"},
-        {"title": "Biscotti di Prato Icecream Design", "srcID": "Portfolio/Img/Kaji/Bennevis4.png"},
-        {"title": "Biscotti di Prato Cheesecake Design", "srcID": "Portfolio/Img/Kaji/Bennevis5.png"},
-        {"title": "Cacao Milk Icecream Design", "srcID": "Portfolio/Img/Kaji/Bennevis6.png"}
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis1.png"},
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis2.png"},
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis3.png"},
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis4.png"},
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis5.png"},
+        {"title": "Product Advertising", "srcID": "Portfolio/Img/Kaji/Bennevis6.png"}
       ],
       "videos": [],
       "motion": [
-        {"title": "Blueberry Flavour Yogurt Icecream Reel", "srcID": "Portfolio/Videos/Bennevis.mp4"}
+        {"title": "Product Advertising Reel", "srcID": "Portfolio/Videos/Bennevis.mp4"}
       ]
     },
     {
       "name": "Bruxelles",
       "workTypeTag": "Client Campaign",
       "graphics": [
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/Bruxelles1.png"},
-        {"title": "Walter Cleyman Design", "srcID": "Portfolio/Img/Kaji/Bruxelles2.png"},
-        {"title": "Creme Hazelnut Design", "srcID": "Portfolio/Img/Kaji/Bruxelles3.png"},
-        {"title": "Creme Caramel Design", "srcID": "Portfolio/Img/Kaji/Bruxelles4.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/Bruxelles5.png"},
-        {"title": "Classic Chocolate Design", "srcID": "Portfolio/Img/Kaji/Bruxelles6.png"},
-        {"title": "Classic Chocolate Design", "srcID": "Portfolio/Img/Kaji/Bruxelles7.png"},
-        {"title": "Creme Hazelnut Design", "srcID": "Portfolio/Img/Kaji/Bruxelles8.png"},
-        {"title": "Walter Cleyman Design", "srcID": "Portfolio/Img/Kaji/Bruxelles9.png"},
-        {"title": "Walter Cleyman Design", "srcID": "Portfolio/Img/Kaji/Bruxelles10.png"},
-        {"title": "Creme Caramel Design", "srcID": "Portfolio/Img/Kaji/Bruxelles11.png"},
-        {"title": "Creme Caramel Design", "srcID": "Portfolio/Img/Kaji/Bruxelles12.png"}
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Bruxelles1.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles2.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles3.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles4.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Bruxelles5.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles6.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles7.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles8.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles9.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Bruxelles10.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles11.png"},
+        {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles12.png"}
       ],
       "videos": [
-        {"title": "Every Flavour Chocolate Reel", "srcID": "Portfolio/Videos/Bruxelles.mp4"},
-        {"title": "2023 New Year Reel", "srcID": "Portfolio/Videos/Bruxelles1.mp4"}
+        {"title": "Chocolates & Confectionery Reel", "srcID": "Portfolio/Videos/Bruxelles.mp4"},
+        {"title": "Festive & Occasions Reel", "srcID": "Portfolio/Videos/Bruxelles1.mp4"}
       ],
       "motion": [
-        {"title": "Creme Hazelnut Reel", "srcID": "Portfolio/Videos/Bruxelles2.mp4"}
+        {"title": "Chocolates & Confectionery Reel", "srcID": "Portfolio/Videos/Bruxelles2.mp4"}
       ]
     },
     {
       "name": "361",
       "workTypeTag": "Client Campaign",
       "graphics": [
-        {"title": "361 Design", "srcID": "Portfolio/Img/Kaji/361A.png"},
-        {"title": "361 Design", "srcID": "Portfolio/Img/Kaji/361B.png"},
-        {"title": "361 Design", "srcID": "Portfolio/Img/Kaji/361C.png"},
-        {"title": "361 Design", "srcID": "Portfolio/Img/Kaji/361D.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/361E.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/361F.png"},
-        {"title": "361 Design", "srcID": "Portfolio/Img/Kaji/361G.png"},
-        {"title": "361 Print Design", "srcID": "Portfolio/Img/Kaji/361-print.png", "group": "Printing Materials"}
+        {"title": "Sportswear & Fitness", "srcID": "Portfolio/Img/Kaji/361A.png"},
+        {"title": "Sportswear & Fitness", "srcID": "Portfolio/Img/Kaji/361B.png"},
+        {"title": "Sportswear & Fitness", "srcID": "Portfolio/Img/Kaji/361C.png"},
+        {"title": "Sportswear & Fitness", "srcID": "Portfolio/Img/Kaji/361D.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/361E.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/361F.png"},
+        {"title": "Sportswear & Fitness", "srcID": "Portfolio/Img/Kaji/361G.png"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kaji/361-print.png", "group": "Printing Materials"}
       ],
       "videos": [],
       "motion": []
@@ -118,28 +118,28 @@
       "name": "Miss Universe Nepal",
       "workTypeTag": "Client Campaign",
       "graphics": [
-        {"title": "Registration Design", "srcID": "Portfolio/Img/Kaji/MU1.png"},
-        {"title": "Registration Design", "srcID": "Portfolio/Img/Kaji/MU2.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kaji/MU3.png"},
-        {"title": "Miss Universe Design", "srcID": "Portfolio/Img/Kaji/MU4.png"},
-        {"title": "Miss Universe Design", "srcID": "Portfolio/Img/Kaji/MU5.png"},
-        {"title": "Miss Universe Print Design", "srcID": "Portfolio/Img/Kaji/MU-printing.png", "group": "Printing Materials"},
-        {"title": "Miss Universe Print Design", "srcID": "Portfolio/Img/Kaji/MU-printing1.png", "group": "Printing Materials"}
+        {"title": "Pageants & Events", "srcID": "Portfolio/Img/Kaji/MU1.png"},
+        {"title": "Pageants & Events", "srcID": "Portfolio/Img/Kaji/MU2.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/MU3.png"},
+        {"title": "Pageants & Events", "srcID": "Portfolio/Img/Kaji/MU4.png"},
+        {"title": "Pageants & Events", "srcID": "Portfolio/Img/Kaji/MU5.png"},
+        {"title": "Event Collateral", "srcID": "Portfolio/Img/Kaji/MU-printing.png", "group": "Printing Materials"},
+        {"title": "Event Collateral", "srcID": "Portfolio/Img/Kaji/MU-printing1.png", "group": "Printing Materials"}
       ],
       "videos": [],
       "motion": [
-        {"title": "Registration Opening Soon Reel", "srcID": "Portfolio/Videos/MissUniverse.mp4"},
-        {"title": "Applications Are Open Reel", "srcID": "Portfolio/Videos/MissUniverse1.mp4"}
+        {"title": "Pageants & Events Reel", "srcID": "Portfolio/Videos/MissUniverse.mp4"},
+        {"title": "Pageants & Events Reel", "srcID": "Portfolio/Videos/MissUniverse1.mp4"}
       ]
     },
     {
       "name": "Norvic Hospital",
       "workTypeTag": "Client Campaign",
       "graphics": [
-        {"title": "Norvic Print Design", "srcID": "Portfolio/Img/Kaji/Norvic-printing.png", "group": "Printing Materials"},
-        {"title": "Norvic Print Design", "srcID": "Portfolio/Img/Kaji/Norvic-printing1.png", "group": "Printing Materials"},
-        {"title": "Norvic Print Design", "srcID": "Portfolio/Img/Kaji/Norvic-printing2.png", "group": "Printing Materials"},
-        {"title": "Norvic Print Design", "srcID": "Portfolio/Img/Kaji/Norvic-printing3.png", "group": "Printing Materials"}
+        {"title": "Corporate & Medical", "srcID": "Portfolio/Img/Kaji/Norvic-printing.png", "group": "Printing Materials"},
+        {"title": "Corporate & Medical", "srcID": "Portfolio/Img/Kaji/Norvic-printing1.png", "group": "Printing Materials"},
+        {"title": "Corporate & Medical", "srcID": "Portfolio/Img/Kaji/Norvic-printing2.png", "group": "Printing Materials"},
+        {"title": "Corporate & Medical", "srcID": "Portfolio/Img/Kaji/Norvic-printing3.png", "group": "Printing Materials"}
       ],
       "videos": [],
       "motion": []
@@ -155,50 +155,50 @@
       "name": "Kashyap Advisors",
       "workTypeTag": "Digital & Print Design",
       "graphics": [
-        {"title": "Malta Design", "srcID": "Portfolio/Img/Kashyap/Kashyap1.png", "group": "Digital Designs"},
-        {"title": "Malta Design", "srcID": "Portfolio/Img/Kashyap/Kashyap2.png", "group": "Digital Designs"},
-        {"title": "Italy Design", "srcID": "Portfolio/Img/Kashyap/Kashyap3.png", "group": "Digital Designs"},
-        {"title": "UK Design", "srcID": "Portfolio/Img/Kashyap/Kashyap4.png", "group": "Digital Designs"},
-        {"title": "Slovenia Design", "srcID": "Portfolio/Img/Kashyap/Kashyap5.png", "group": "Digital Designs"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Kashyap/Kashyap6.png", "group": "Digital Designs"},
-        {"title": "Congratulations Design", "srcID": "Portfolio/Img/Kashyap/Kashyap7.png", "group": "Digital Designs"},
-        {"title": "Partnership Design", "srcID": "Portfolio/Img/Kashyap/Kashyap8.png", "group": "Digital Designs"},
-        {"title": "Austria Design", "srcID": "Portfolio/Img/Kashyap/Kashyap9.png", "group": "Digital Designs"},
-        {"title": "Opening Soon Design", "srcID": "Portfolio/Img/Kashyap/Printing/Dang.png", "group": "Printing Materials"},
-        {"title": "Grand Opening Design", "srcID": "Portfolio/Img/Kashyap/Printing/Grand Opening-Lumbini.png", "group": "Printing Materials"},
-        {"title": "Grand Opening Design", "srcID": "Portfolio/Img/Kashyap/Printing/Grand Opening-Lumbini1.png", "group": "Printing Materials"},
-        {"title": "Italy Design-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapA.png", "group": "Printing Materials"},
-        {"title": "Italy Design-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapA-1.png", "group": "Printing Materials"},
-        {"title": "Stand Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapB.png", "group": "Printing Materials"},
-        {"title": "Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapC.png", "group": "Printing Materials"},
-        {"title": "Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapD.png", "group": "Printing Materials"},
-        {"title": "Language Design-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapE.png", "group": "Printing Materials"},
-        {"title": "Language Design-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapF.png", "group": "Printing Materials"},
-        {"title": "Investor Design-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapG.png", "group": "Printing Materials"},
-        {"title": "Investor Design-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapG-1.png", "group": "Printing Materials"},
-        {"title": "Stand Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapH.png", "group": "Printing Materials"},
-        {"title": "Stand Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapI.png", "group": "Printing Materials"},
-        {"title": "Info Design-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapJ.png", "group": "Printing Materials"},
-        {"title": "Info Design-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapJ-1.png", "group": "Printing Materials"},
-        {"title": "Stand Banner Design", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapK.png", "group": "Printing Materials"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap1.png", "group": "Digital Designs"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap2.png", "group": "Digital Designs"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap3.png", "group": "Digital Designs"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap4.png", "group": "Digital Designs"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap5.png", "group": "Digital Designs"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kashyap/Kashyap6.png", "group": "Digital Designs"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Kashyap7.png", "group": "Digital Designs"},
+        {"title": "Corporate Campaign", "srcID": "Portfolio/Img/Kashyap/Kashyap8.png", "group": "Digital Designs"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Kashyap/Kashyap9.png", "group": "Digital Designs"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Printing/Dang.png", "group": "Printing Materials"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Printing/Grand Opening-Lumbini.png", "group": "Printing Materials"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Printing/Grand Opening-Lumbini1.png", "group": "Printing Materials"},
+        {"title": "Print & Signage-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapA.png", "group": "Printing Materials"},
+        {"title": "Print & Signage-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapA-1.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapB.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapC.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapD.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyers-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapE.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyers-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapF.png", "group": "Printing Materials"},
+        {"title": "Corporate Campaign-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapG.png", "group": "Printing Materials"},
+        {"title": "Corporate Campaign-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapG-1.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapH.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapI.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyers-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapJ.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyers-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapJ-1.png", "group": "Printing Materials"},
+        {"title": "Print & Signage", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapK.png", "group": "Printing Materials"},
         {"title": "Countries Design-1", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapL.png", "group": "Printing Materials"},
         {"title": "Countries Design-2", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapL-1.png", "group": "Printing Materials"},
         {"title": "Countries Design-3", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapL-2.png", "group": "Printing Materials"},
         {"title": "Countries Design-4", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapL-3.png", "group": "Printing Materials"},
-        {"title": "Offer Design-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapM.png", "group": "Printing Materials"},
-        {"title": "Offer Design-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapM-1.png", "group": "Printing Materials"},
-        {"title": "Opening Soon Design", "srcID": "Portfolio/Img/Kashyap/Printing/Tulsipur.png", "group": "Printing Materials"}
+        {"title": "Promotional Flyers-Front", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapM.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyers-Back", "srcID": "Portfolio/Img/Kashyap/Printing/KashyapM-1.png", "group": "Printing Materials"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Printing/Tulsipur.png", "group": "Printing Materials"}
       ],
       "videos": [
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap1.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap2.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap3.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap4.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap5.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap6.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap7.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Kashyap8.mp4"}
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap1.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap2.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap3.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap4.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap5.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap6.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap7.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap8.mp4"}
       ],
       "motion": []
     },
@@ -213,23 +213,23 @@
       "name": "Paila Education Consultancy",
       "workTypeTag": "Educational Campaign Design",
       "graphics": [
-        {"title": "Goodluck Design", "srcID": "Portfolio/Img/Paila/Paila1.png"},
-        {"title": "Exclusive Day Design", "srcID": "Portfolio/Img/Paila/Paila2.png"},
-        {"title": "Korea Design", "srcID": "Portfolio/Img/Paila/Paila3.png"},
-        {"title": "Scholarship Design", "srcID": "Portfolio/Img/Paila/Paila4.png"},
-        {"title": "Offer Design", "srcID": "Portfolio/Img/Paila/Paila5.png"},
-        {"title": "UK Design", "srcID": "Portfolio/Img/Paila/Paila6.png"},
-        {"title": "Canada Design", "srcID": "Portfolio/Img/Paila/Paila7.png"},
-        {"title": "UK Design", "srcID": "Portfolio/Img/Paila/Paila8.png"},
-        {"title": "Offer Design", "srcID": "Portfolio/Img/Paila/Paila9.png"},
-        {"title": "USA Design", "srcID": "Portfolio/Img/Paila/Paila10.png"}
+        {"title": "Student Wishes", "srcID": "Portfolio/Img/Paila/Paila1.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila2.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila3.png"},
+        {"title": "Offers & Deals", "srcID": "Portfolio/Img/Paila/Paila4.png"},
+        {"title": "Offers & Deals", "srcID": "Portfolio/Img/Paila/Paila5.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila6.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila7.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila8.png"},
+        {"title": "Offers & Deals", "srcID": "Portfolio/Img/Paila/Paila9.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila10.png"}
       ],
       "videos": [
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Paila.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Paila1.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Paila2.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Paila3.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Paila4.mp4"}
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila1.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila2.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila3.mp4"},
+        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila4.mp4"}
       ],
       "motion": []
     },
@@ -244,16 +244,16 @@
       "name": "Craftalaya",
       "workTypeTag": "Company Work",
       "graphics": [
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya1.png"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya2.png"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya3.png"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya4.png"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya5.png"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Craftalaya/Craftalaya6.png"}
+        {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya1.png"},
+        {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya2.png"},
+        {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya3.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Craftalaya/Craftalaya4.png"},
+        {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya5.png"},
+        {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya6.png"}
       ],
       "videos": [
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Craftalaya.mp4"},
-        {"title": "Reel Video", "srcID": "Portfolio/Videos/Craftalaya1.mp4"}
+        {"title": "Agency Reel", "srcID": "Portfolio/Videos/Craftalaya.mp4"},
+        {"title": "Agency Reel", "srcID": "Portfolio/Videos/Craftalaya1.mp4"}
       ],
       "motion": []
     },
@@ -262,13 +262,13 @@
       "name": "Glorious Nepal Educational Consultancy",
       "workTypeTag": "Agency Client",
       "graphics": [
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Craftalaya/Glorious1.png"},
-        {"title": "UK Design", "srcID": "Portfolio/Img/Craftalaya/Glorious2.png"},
-        {"title": "Japan Design", "srcID": "Portfolio/Img/Craftalaya/Glorious3.png"},
-        {"title": "Denmark Design", "srcID": "Portfolio/Img/Craftalaya/Glorious4.png"},
-        {"title": "France Design", "srcID": "Portfolio/Img/Craftalaya/Glorious5.png"},
-        {"title": "Language Design", "srcID": "Portfolio/Img/Craftalaya/Glorious6.png"},
-        {"title": "France Design", "srcID": "Portfolio/Img/Craftalaya/Glorious7.png"}
+        {"title": "Promotional Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious1.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious2.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious3.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious4.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious5.png"},
+        {"title": "Offers & Deals", "srcID": "Portfolio/Img/Craftalaya/Glorious6.png"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Craftalaya/Glorious7.png"}
       ],
       "videos": [],
       "motion": []
@@ -277,12 +277,12 @@
       "name": "Smart Holidays",
       "workTypeTag": "Travel Advertisement Campaign",
       "graphics": [
-        {"title": "Bali Design", "srcID": "Portfolio/Img/Craftalaya/Travel1.png"},
-        {"title": "Lhasa Design", "srcID": "Portfolio/Img/Craftalaya/Travel2.png"},
-        {"title": "India Design", "srcID": "Portfolio/Img/Craftalaya/Travel3.png"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Craftalaya/Travel5.png"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Craftalaya/Travel8.png"},
-        {"title": "Dubai Design", "srcID": "Portfolio/Img/Craftalaya/Travel9.png"}
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel1.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel2.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel3.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Craftalaya/Travel5.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel8.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel9.png"}
       ],
       "videos": [],
       "motion": []
@@ -291,8 +291,8 @@
       "name": "AT Travels and Tours",
       "workTypeTag": "Travel Advertisement Campaign",
       "graphics": [
-        {"title": "Permit Design", "srcID": "Portfolio/Img/Craftalaya/Travel7.png"},
-        {"title": "KTM Design", "srcID": "Portfolio/Img/Craftalaya/Travel10.png"}
+        {"title": "Promotional Ads", "srcID": "Portfolio/Img/Craftalaya/Travel7.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel10.png"}
       ],
       "videos": [],
       "motion": []
@@ -301,8 +301,8 @@
       "name": "New Journey Travels and Tourism LLC",
       "workTypeTag": "Travel Advertisement Campaign",
       "graphics": [
-        {"title": "Dubai Design", "srcID": "Portfolio/Img/Craftalaya/Travel4.png"},
-        {"title": "Super Sale Design", "srcID": "Portfolio/Img/Craftalaya/Travel6.png"}
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel4.png"},
+        {"title": "Travel Packages", "srcID": "Portfolio/Img/Craftalaya/Travel6.png"}
       ],
       "videos": [],
       "motion": []
@@ -318,26 +318,26 @@
       "name": "Sprachschule Kathmandu",
       "workTypeTag": "Digital & Print Design",
       "graphics": [
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule1.png", "group": "Digital Designs"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule2.png", "group": "Digital Designs"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule3.png", "group": "Digital Designs"},
-        {"title": "Promotional Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule4.png", "group": "Digital Designs"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule5.png", "group": "Digital Designs"},
-        {"title": "Festive Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule6.png", "group": "Digital Designs"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule7.png", "group": "Digital Designs"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Sprachschule8.png", "group": "Digital Designs"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleA.png", "group": "Printing Materials"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleB.png", "group": "Printing Materials"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Sprachschule1.png", "group": "Digital Designs"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Sprachschule2.png", "group": "Digital Designs"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Sprachschule3.png", "group": "Digital Designs"},
+        {"title": "Promotional Ads", "srcID": "Portfolio/Img/Sprachschule/Sprachschule4.png", "group": "Digital Designs"},
+        {"title": "Educational Social Posts", "srcID": "Portfolio/Img/Sprachschule/Sprachschule5.png", "group": "Digital Designs"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Sprachschule/Sprachschule6.png", "group": "Digital Designs"},
+        {"title": "Educational Social Posts", "srcID": "Portfolio/Img/Sprachschule/Sprachschule7.png", "group": "Digital Designs"},
+        {"title": "Educational Social Posts", "srcID": "Portfolio/Img/Sprachschule/Sprachschule8.png", "group": "Digital Designs"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleA.png", "group": "Printing Materials"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleB.png", "group": "Printing Materials"},
         {"title": "Banner Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleC.png", "group": "Printing Materials"},
         {"title": "Wallpaper Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleD.png", "group": "Printing Materials"},
         {"title": "Wallpaper Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleE.png", "group": "Printing Materials"},
-        {"title": "Stand Banner Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleF.png", "group": "Printing Materials"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleG.png", "group": "Printing Materials"},
-        {"title": "Wallpaper Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleH.png", "group": "Printing Materials"},
-        {"title": "Wallpaper Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleI.png", "group": "Printing Materials"},
-        {"title": "Bill Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleJ.png", "group": "Printing Materials"},
-        {"title": "Engagement Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleK.png", "group": "Printing Materials"},
-        {"title": "Info Design", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleL.png", "group": "Printing Materials"}
+        {"title": "Print Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleF.png", "group": "Printing Materials"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleG.png", "group": "Printing Materials"},
+        {"title": "Learning Infographics", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleH.png", "group": "Printing Materials"},
+        {"title": "Learning Infographics", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleI.png", "group": "Printing Materials"},
+        {"title": "Print Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleJ.png", "group": "Printing Materials"},
+        {"title": "Institute Event Collateral", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleK.png", "group": "Printing Materials"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Sprachschule/Printing/SprachschuleL.png", "group": "Printing Materials"}
       ],
       "videos": [],
       "motion": [
