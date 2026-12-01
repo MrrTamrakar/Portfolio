@@ -132,19 +132,19 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 .org-card:hover { transform: translateY(-4px); border-color: rgba(198, 161, 91, 0.6); }
 .org-card:hover::before { opacity: 1; }
 .org-card-header { margin-bottom: 0.7rem; }
-.glass-ui-logo-box { width: 64px; height: 64px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; padding: 10px; }
+.glass-ui-logo-box { width: 96px; height: 96px; border-radius: 22px; background: #fff; border: 1px solid rgba(255, 255, 255, 0.9); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); display: grid; place-items: center; padding: 12px; }
 .org-logo-img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
 .org-card h3 { font-size: 1.5rem; font-weight: 700; }
 .org-role-tag { font-size: 0.9rem; font-weight: 500; color: var(--gold); }
 .org-card p { color: var(--muted); font-size: 0.95rem; }
 .personal-card { grid-column: 1 / -1; background: linear-gradient(120deg, var(--surface), rgba(0, 123, 255, 0.1)); flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.5rem; }
 .personal-card .org-card-header { margin: 0; }
-.personal-card h3, .personal-card .org-role-tag, .personal-card p { flex: 1 1 calc(100% - 100px); }
+.personal-card h3, .personal-card .org-role-tag, .personal-card p { flex: 1 1 calc(100% - 130px); }
 .personal-card h3 { font-size: 1.8rem; }
 .personal-card p { max-width: 44rem; flex-basis: 100%; }
 .org-skeleton-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.25rem; }
 .skeleton-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 1.6rem; }
-.skeleton-logo { width: 64px; height: 64px; border-radius: 16px; background: var(--surface-2); margin-bottom: 1rem; }
+.skeleton-logo { width: 96px; height: 96px; border-radius: 22px; background: var(--surface-2); margin-bottom: 1rem; }
 .skeleton-line { height: 12px; border-radius: 6px; background: var(--surface-2); margin-top: 0.75rem; }
 .skeleton-line.wide { width: 80%; } .skeleton-line.medium { width: 60%; } .skeleton-line.narrow { width: 40%; }
 
@@ -402,3 +402,5 @@ button, .nav-route, .org-card, .marquee-tile, .graphic-media-box { touch-action:
 
 /* Skip link target: focusable for the skip link, but no ring around the whole page */
 #main-content:focus { outline: none; }
+
+@media (max-width: 600px) { .glass-ui-logo-box, .skeleton-logo { width: 84px; height: 84px; border-radius: 20px; } }
