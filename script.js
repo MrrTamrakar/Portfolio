@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
         .replace(/'/g, "&#39;");
 
     // =========================================================================
-    // 1. INTRO LOADER — logo mark, two lines, clouds and birds
+    // 1. INTRO LOADER — logo mark and two lines
     // =========================================================================
     (function runIntro() {
         const loader = document.getElementById("intro-loader");
@@ -77,69 +77,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (yearEl) yearEl.textContent = yearNow;
     document.querySelectorAll(".footer-year").forEach(el => { el.textContent = yearNow; });
 
-    // =========================================================================
-    // 2. AMBIENT PARTICLE CANVAS (retina-aware, pauses when tab is hidden)
-    // =========================================================================
-    (function initAmbientCanvas() {
-        const canvas = document.getElementById("ambient-canvas");
-        if (!canvas || prefersReducedMotion) return;
-
-        const ctx = canvas.getContext("2d");
-        let w = 0, h = 0, rafID = null;
-
-        function size() {
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            w = window.innerWidth;
-            h = window.innerHeight;
-            canvas.width = Math.floor(w * dpr);
-            canvas.height = Math.floor(h * dpr);
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        }
-        size();
-
-        const count = window.innerWidth < 768 ? 14 : 26;
-        const dots = [];
-        for (let i = 0; i < count; i++) {
-            dots.push({
-                x: Math.random() * w,
-                y: Math.random() * h,
-                r: Math.random() * 1.2 + 1,
-                vx: (Math.random() - 0.5) * 0.15,
-                vy: (Math.random() - 0.5) * 0.15
-            });
-        }
-
-        function draw() {
-            ctx.clearRect(0, 0, w, h);
-            for (const d of dots) {
-                d.x += d.vx; d.y += d.vy;
-                if (d.x < 0 || d.x > w) d.vx *= -1;
-                if (d.y < 0 || d.y > h) d.vy *= -1;
-                ctx.beginPath();
-                ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-                ctx.fillStyle = "rgba(0, 122, 255, 0.15)";
-                ctx.fill();
-            }
-            rafID = requestAnimationFrame(draw);
-        }
-        draw();
-
-        let resizeTimer = null;
-        window.addEventListener("resize", () => {
-            clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(size, 150);
-        });
-
-        document.addEventListener("visibilitychange", () => {
-            if (document.hidden) {
-                if (rafID) cancelAnimationFrame(rafID);
-                rafID = null;
-            } else if (!rafID) {
-                draw();
-            }
-        });
-    })();
-
     // Pause the persistent background sky / grain / light-sweep whenever the
     // tab isn't visible — no point animating something nobody can see.
     document.addEventListener("visibilitychange", () => {
@@ -163,9 +100,15 @@ document.addEventListener("DOMContentLoaded", () => {
         const headers = document.querySelectorAll(".site-header");
         if (!headers.length) return;
         let ticking = false;
+        const chipBar = document.querySelector(".mini-nav-bar");
         function update() {
             const scrolled = window.scrollY > 24;
             headers.forEach(h => h.classList.toggle("scrolled", scrolled));
+            // The company chip bar only gets its background once it has actually stuck under the header.
+            if (chipBar) {
+                const stuckAt = parseFloat(getComputedStyle(chipBar).top) || 0;
+                chipBar.classList.toggle("is-stuck", chipBar.getBoundingClientRect().top <= stuckAt + 1 && window.scrollY > 24);
+            }
             ticking = false;
         }
         window.addEventListener("scroll", () => {
@@ -184,7 +127,7 @@ document.addEventListener("DOMContentLoaded", () => {
         kaji: {
             title: "Kaji Production",
             role: "Graphic Designer, Motion Designer & Video Editor",
-            timeline: "APR 2026 – SEP 2026",
+            timeline: "Apr 2026 – Sep 2026",
             achievements: [
                 "Directing the creative visual identity for high-profile promotional campaigns.",
                 "Managing complex project timelines and technical pacing adjustments.",
@@ -195,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
         paila: {
             title: "Paila Education Consultancy",
             role: "Graphic Designer & Video Editor",
-            timeline: "JUN 2025 – JUL 2026",
+            timeline: "Jun 2025 – Jul 2026",
             achievements: [
                 "1. Graphic Designer & Video Editor (Nov 2025 – Jul 2026)",
                 "Designed social media posts, educational graphics, podcast videos and promotional visuals.",
@@ -210,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
         kashyap: {
             title: "Kashyap Advisors",
             role: "Graphic Designer & Video Editor",
-            timeline: "DEC 2025 – MAY 2026",
+            timeline: "Dec 2025 – May 2026",
             achievements: [
                 "Led creative execution for group entities, ensuring a unified visual identity across all platforms.",
                 "Developed marketing collateral, promotional campaigns, printing materials and consultancy-focused communication materials.",
@@ -221,7 +164,7 @@ document.addEventListener("DOMContentLoaded", () => {
         craftalaya: {
             title: "Craftalaya",
             role: "Graphic Designer & Video Editor (Freelance)",
-            timeline: "JUN 2024 – NOV 2025",
+            timeline: "Jun 2024 – Nov 2025",
             achievements: [
                 "Designed customisable social media posts, ads and promotional creative assets.",
                 "Edited promotional videos using Adobe Premiere Pro and After Effects.",
@@ -232,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
         sprachschule: {
             title: "Sprachschule Kathmandu",
             role: "Digital Media Coordinator / Junior Assistant Manager / Graphic Designer",
-            timeline: "OCT 2024 – NOV 2025",
+            timeline: "Oct 2024 – Nov 2025",
             achievements: [
                 "1. Digital Media Coordinator (Jul 2025 – Nov 2025)",
                 "Planned and executed social media content calendars.",
@@ -375,6 +318,8 @@ document.addEventListener("DOMContentLoaded", () => {
         credTitle.textContent = titleText || "Document";
         credModal.classList.add("active");
         syncBodyScroll();
+        const cb = credModal.querySelector(".document-close-btn");
+        if (cb) cb.focus({ preventScroll: true });
     };
 
     window.closeCredentialModal = function () {
@@ -387,16 +332,21 @@ document.addEventListener("DOMContentLoaded", () => {
     window.openImageLightbox = function (imagePath, titleText) {
         if (!lightboxModal || !lightboxImg) return;
         lastFocused = document.activeElement;
+        lightboxModal.classList.add("is-loading");
+        lightboxImg.onload = lightboxImg.onerror = () => lightboxModal.classList.remove("is-loading");
         lightboxImg.src = imagePath;
         lightboxImg.alt = titleText || "Full size graphic preview";
         lightboxModal.classList.add("active");
         syncBodyScroll();
+        const lb = lightboxModal.querySelector(".lightbox-close-btn");
+        if (lb) lb.focus({ preventScroll: true });
     };
 
     window.closeImageLightbox = function () {
         if (!lightboxModal || !lightboxModal.classList.contains("active")) return;
         lightboxModal.classList.remove("active");
         syncBodyScroll();
+        if (lastFocused && lastFocused.focus && !anyModalOpen()) lastFocused.focus({ preventScroll: true });
         setTimeout(() => { if (lightboxImg && !lightboxModal.classList.contains("active")) lightboxImg.src = ""; }, 350);
     };
 
@@ -433,6 +383,20 @@ document.addEventListener("DOMContentLoaded", () => {
         if (detailsModal && detailsModal.classList.contains("active")) return closeDetailsModal();
     });
 
+    // Keep Tab inside whichever dialog is open.
+    document.addEventListener("keydown", (e) => {
+        if (e.key !== "Tab") return;
+        const open = [lightboxModal, credModal, detailsModal].find(m => m && m.classList.contains("active"));
+        if (!open) return;
+        const items = Array.from(open.querySelectorAll("button, [href], input, [tabindex]:not([tabindex='-1'])"))
+            .filter(el => el.getClientRects().length);
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (!open.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+        else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
     // "Read more details" buttons in the Experience timeline.
     document.addEventListener("click", (e) => {
         const btn = e.target.closest(".expand-details-btn[data-exp]");
@@ -464,7 +428,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (orgGridElement) {
                 orgGridElement.style.display = "";
                 orgGridElement.innerHTML =
-                    '<p style="color:var(--text-muted);padding:2rem 0;">Could not load projects right now. Please refresh the page.</p>';
+                    '<p style="color:var(--muted);padding:2rem 0;">Could not load projects right now. Please refresh the page.</p>';
             }
             throw err;
         });
@@ -609,7 +573,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         if (!html) {
-            html = `<p style="color:var(--text-muted);padding:2rem 0;">Nothing here yet.</p>`;
+            html = `<p style="color:var(--muted);padding:2rem 0;">Nothing here yet.</p>`;
         }
 
         container.innerHTML = `<div class="category-stat-banner">
@@ -735,6 +699,15 @@ document.addEventListener("DOMContentLoaded", () => {
     // Graceful placeholders when a file is missing, plus portrait video sizing.
     function attachMediaFallbacks(container) {
         container.querySelectorAll(".graphic-media-box img").forEach(img => {
+            if (img.complete) return;
+            const box = img.parentNode;
+            box.classList.add("is-loading");
+            const done = () => box.classList.remove("is-loading");
+            img.addEventListener("load", done, { once: true });
+            img.addEventListener("error", done, { once: true });
+        });
+
+        container.querySelectorAll(".graphic-media-box img").forEach(img => {
             img.addEventListener("error", () => {
                 const box = img.parentNode;
                 if (box) {
@@ -746,9 +719,10 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         container.querySelectorAll(".vault-media-box video").forEach(video => {
+            video.addEventListener("loadedmetadata", () => { if (video.parentElement) video.parentElement.classList.add("is-ready"); }, { once: true });
             video.addEventListener("error", () => {
                 const box = video.parentNode;
-                if (box) box.innerHTML = '<div class="media-fallback">🎬</div>';
+                if (box) { box.classList.add("is-ready"); box.innerHTML = '<div class="media-fallback">🎬</div>'; }
             }, { once: true });
 
             video.addEventListener("loadedmetadata", () => {
@@ -848,6 +822,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 entries.forEach(entry => {
                     if (!entry.isIntersecting) return;
                     links.forEach(l => l.link.classList.toggle("active-jump", l.block === entry.target));
+                    const on = links.find(l => l.block === entry.target);
+                    if (on) miniNav.scrollTo({ left: on.link.offsetLeft - (miniNav.clientWidth - on.link.offsetWidth) / 2, behavior: prefersReducedMotion ? "auto" : "smooth" });
                 });
             }, { rootMargin: "-40% 0px -55% 0px" });
             links.forEach(l => spy.observe(l.block));
@@ -975,12 +951,16 @@ document.addEventListener("DOMContentLoaded", () => {
             void targetedPanel.offsetWidth;
             requestAnimationFrame(() => targetedPanel.classList.add("active"));
         }
-        document.querySelectorAll(".nav-route").forEach(route => route.classList.remove("active"));
+        document.querySelectorAll(".nav-route").forEach(route => { route.classList.remove("active"); route.removeAttribute("aria-current"); });
         const activeRouteButton = document.getElementById(`nav-${sectionID}`);
         if (activeRouteButton) {
             activeRouteButton.classList.add("active");
-            if (window.innerWidth <= 768 && activeRouteButton.scrollIntoView) {
-                activeRouteButton.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+            activeRouteButton.setAttribute("aria-current", "page");
+            // On phones the menu scrolls sideways: bring the active tab into view (without moving the page).
+            const bar = activeRouteButton.closest(".navigation-bar");
+            if (bar && bar.scrollWidth > bar.clientWidth + 1) {
+                const left = activeRouteButton.offsetLeft - (bar.clientWidth - activeRouteButton.offsetWidth) / 2;
+                bar.scrollTo({ left, behavior: prefersReducedMotion ? "auto" : "smooth" });
             }
         }
         currentSection = sectionID;
@@ -1001,6 +981,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const changed = sectionTargetID !== currentSection;
         _showSectionOnly(sectionTargetID);
+        const enterPanel = document.getElementById(`section-${sectionTargetID}`);
+        if (enterPanel && changed && !prefersReducedMotion) {
+            enterPanel.classList.remove("fade-in"); void enterPanel.offsetWidth; enterPanel.classList.add("fade-in");
+        }
         window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
 
         if (pushHistory && changed) {
@@ -1014,13 +998,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const route = e.target.closest(".nav-route[data-section]");
         if (route) { e.preventDefault(); switchSection(route.dataset.section); }
     });
-    document.querySelectorAll(".nav-route[data-section]").forEach(route => {
-        route.addEventListener("keydown", (e) => {
-            if (e.key === "Enter" || e.key === " ") {
-                e.preventDefault();
-                switchSection(route.dataset.section);
-            }
-        });
+    const skipLink = document.querySelector(".skip-to-content");
+    if (skipLink) skipLink.addEventListener("click", (e) => {
+        e.preventDefault();
+        const main = document.getElementById("main-content");
+        if (main) { main.focus(); main.scrollIntoView({ block: "start" }); }
     });
     const brandLink = document.getElementById("brand-home-link");
     if (brandLink) brandLink.addEventListener("click", (e) => { e.preventDefault(); switchSection("work"); });
@@ -1075,35 +1057,47 @@ document.addEventListener("DOMContentLoaded", () => {
     const errorMsg = document.getElementById("form-error-msg");
 
     if (contactForm && submitBtn) {
+        const restLabel = "Send message";
+        let sending = false, doneTimer = null;
+
         contactForm.addEventListener("submit", async (e) => {
             e.preventDefault();
-
+            if (sending) return;               // drop double clicks
+            sending = true;
+            clearTimeout(doneTimer);
             if (successMsg) successMsg.style.display = "none";
             if (errorMsg) errorMsg.style.display = "none";
 
-            submitBtn.disabled = true;
+            submitBtn.style.minWidth = submitBtn.offsetWidth + "px";   // hold width, no shifting
+            submitBtn.classList.remove("is-done");
+            submitBtn.setAttribute("aria-busy", "true");
             submitBtn.textContent = "Sending…";
 
+            let ok = false;
             try {
-                const formData = new FormData(contactForm);
-                const response = await fetch("https://api.web3forms.com/submit", {
-                    method: "POST",
-                    body: formData
-                });
+                const response = await fetch("https://api.web3forms.com/submit", { method: "POST", body: new FormData(contactForm) });
                 const result = await response.json().catch(() => ({}));
-
-                if (response.ok && result.success) {
-                    if (successMsg) successMsg.style.display = "block";
-                    contactForm.reset();
-                } else if (errorMsg) {
-                    errorMsg.style.display = "block";
-                }
+                ok = response.ok && !!result.success;
             } catch (err) {
                 console.error("Form submission failed:", err);
+            }
+
+            sending = false;
+            submitBtn.removeAttribute("aria-busy");
+            if (ok) {
+                if (successMsg) successMsg.style.display = "block";
+                contactForm.reset();
+                submitBtn.classList.add("is-done");
+                submitBtn.textContent = "Sent";
+                doneTimer = setTimeout(() => {
+                    submitBtn.classList.remove("is-done");
+                    submitBtn.textContent = restLabel;
+                    submitBtn.style.minWidth = "";
+                }, 1200);
+            } else {
                 if (errorMsg) errorMsg.style.display = "block";
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.textContent = "Send Message";
+                submitBtn.textContent = restLabel;
+                submitBtn.style.minWidth = "";
             }
         });
     }
@@ -1164,5 +1158,126 @@ document.addEventListener("DOMContentLoaded", () => {
     const clearHold = () => { if (touchHoldTimer) { clearTimeout(touchHoldTimer); touchHoldTimer = null; } };
     document.addEventListener("touchend", clearHold, { passive: true });
     document.addEventListener("touchmove", clearHold, { passive: true });
+
+    // =========================================================================
+    // 14. BRAND MOTION — cursor-reactive dot grid + scrolling work marquee
+    // =========================================================================
+    (function initDotGrid() {
+        const canvas = document.getElementById("dot-grid");
+        if (!canvas) return;
+        if (window.matchMedia("(hover: none), (pointer: coarse)").matches) { canvas.style.display = "none"; return; }
+        const ctx = canvas.getContext("2d");
+        const GAP = 30, RADIUS = 190, R2 = RADIUS * RADIUS, TAU = Math.PI * 2;
+        const GOLD = [198, 161, 91], BLUE = [0, 123, 255];
+        let w = 0, h = 0, last = 0;
+        const m = { x: -999, y: -999, tx: -999, ty: -999 };
+
+        function size() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = window.innerWidth; h = window.innerHeight;
+            canvas.width = Math.floor(w * dpr); canvas.height = Math.floor(h * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        // Far dots share one path and one fill; only dots near the cursor are drawn singly.
+        function frame(now) {
+            m.x += (m.tx - m.x) * 0.14; m.y += (m.ty - m.y) * 0.14;
+            ctx.clearRect(0, 0, w, h);
+            ctx.fillStyle = `rgba(230,232,238,${(0.1 + Math.sin(now / 1400) * 0.03).toFixed(3)})`;
+            ctx.beginPath();
+            const near = [];
+            for (let y = GAP / 2; y < h; y += GAP) {
+                for (let x = GAP / 2; x < w; x += GAP) {
+                    const dx = x - m.x, dy = y - m.y, d2 = dx * dx + dy * dy;
+                    if (d2 < R2) { near.push(x, y, d2); continue; }
+                    ctx.moveTo(x + 1.1, y); ctx.arc(x, y, 1.1, 0, TAU);
+                }
+            }
+            ctx.fill();
+            for (let i = 0; i < near.length; i += 3) {
+                const k = 1 - Math.sqrt(near[i + 2]) / RADIUS;
+                const col = GOLD.map((g, n) => Math.round(BLUE[n] + (g - BLUE[n]) * k)).join(",");
+                ctx.fillStyle = `rgba(${col},${(0.14 + k * 0.85).toFixed(2)})`;
+                ctx.beginPath(); ctx.arc(near[i], near[i + 1], 1 + k * 2.6, 0, TAU); ctx.fill();
+            }
+        }
+        size();
+        window.addEventListener("resize", () => { size(); if (prefersReducedMotion) frame(0); });
+        if (prefersReducedMotion) { frame(0); return; }
+        window.addEventListener("pointermove", (e) => { m.tx = e.clientX; m.ty = e.clientY; }, { passive: true });
+        document.addEventListener("pointerleave", () => { m.tx = m.ty = -999; });
+        (function loop(now) {
+            if (!document.hidden && now - last > 32) { last = now; frame(now); }   // ~30fps is plenty for dots
+            requestAnimationFrame(loop);
+        })(0);
+    })();
+
+    (function initMarquee() {
+        const band = document.getElementById("work-marquee");
+        if (!band) return;
+        projectsDataPromise.then((orgs) => {
+            const pool = [];
+            orgs.forEach(org => {
+                const sections = [org.companySection].concat(org.clients || []);
+                sections.forEach(s => (s && s.graphics || []).forEach(a => { if (!isPrintingAsset(a)) pool.push(a); }));
+            });
+            const step = Math.max(1, Math.floor(pool.length / 16));
+            const picks = pool.filter((_, i) => i % step === 0).slice(0, 16);
+            if (picks.length < 6) return;
+            const tile = (a) => `<div class="marquee-tile" data-zoom="${esc(a.srcID)}" data-title="${esc(a.title)}" role="button" tabindex="0" aria-label="Open ${esc(a.title)}"><img src="${esc(a.srcID)}" alt="${esc(a.title)}" draggable="false"></div>`;
+            const half = Math.ceil(picks.length / 2);
+            const rows = [picks.slice(0, half), picks.slice(half)];
+            band.innerHTML = rows.map(r => {
+                const set = r.map(tile).join("");
+                return `<div class="marquee-row"><div class="marquee-track">${set}${set}</div></div>`;
+            }).join("");
+            band.querySelectorAll("img").forEach(img => img.addEventListener("error", () => {
+                const t = img.closest(".marquee-tile"); if (t) t.style.display = "none";
+            }, { once: true }));
+
+            const imgs = Array.from(band.querySelectorAll("img"));
+            Promise.race([
+                Promise.all(imgs.map(i => i.decode().catch(() => {}))),
+                new Promise(r => setTimeout(r, 4000))
+            ]).then(() => band.classList.add("is-running"));
+
+            if (prefersReducedMotion) return;
+            const rowEls = band.querySelectorAll(".marquee-row");
+            let ticking = false, limit = 0;
+            const measure = () => { limit = Math.max(0, Math.abs(parseFloat(getComputedStyle(rowEls[0]).marginLeft)) - 12); };
+            measure();
+            window.addEventListener("resize", measure);
+            function update() {
+                const y = Math.min(window.scrollY * 0.35, limit);
+                rowEls.forEach((el, i) => { el.style.transform = `translate3d(${i % 2 ? y : -y}px,0,0)`; });
+                ticking = false;
+            }
+            window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+        }).catch(() => {});
+
+        // Marquee tiles open the same lightbox as the graphic tiles.
+        const open = (t) => openImageLightbox(t.dataset.zoom, t.dataset.title);
+        band.addEventListener("click", (e) => { const t = e.target.closest(".marquee-tile"); if (t) open(t); });
+        band.addEventListener("keydown", (e) => {
+            if (e.key !== "Enter" && e.key !== " ") return;
+            const t = e.target.closest(".marquee-tile"); if (t) { e.preventDefault(); open(t); }
+        });
+    })();
+
+    // Keep sticky offsets (company mini-nav, anchor scrolling) tied to the real header height,
+    // which changes when the nav wraps on phones.
+    (function trackHeaderHeight() {
+        const headers = document.querySelectorAll(".site-header");
+        const root = document.documentElement;
+        const set = () => {
+            const visible = Array.from(headers).find(h => h.offsetHeight > 0);
+            if (visible) root.style.setProperty("--header-h", visible.offsetHeight + "px");
+        };
+        set();
+        window.addEventListener("resize", set);
+        if ("ResizeObserver" in window) {
+            const ro = new ResizeObserver(set);
+            headers.forEach(h => ro.observe(h));
+        }
+    })();
 
 });
