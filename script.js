@@ -694,18 +694,40 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
     }
 
-    function buildVideoTile(asset) {
-        const src = esc(asset.srcID);
-        const title = esc(asset.title);
-        return `
-            <div class="vault-item-node">
-                <div class="vault-media-box">
-                    <video data-src="${src}" controls controlsList="nodownload noremoteplayback" disablePictureInPicture preload="none" playsinline></video>
-                </div>
-                <div class="vault-item-meta"><h4>${title}</h4></div>
+    
+function buildVideoTile(asset) {
+    const src = esc(asset.srcID);
+    const title = esc(asset.title);
+
+    const isYouTube = src.includes("youtube.com/embed/");
+
+    const videoPlayer = isYouTube
+        ? `<iframe
+                src="${src}"
+                title="${title}"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy">
+           </iframe>`
+        : `<video
+                data-src="${src}"
+                controls
+                controlsList="nodownload noremoteplayback"
+                disablePictureInPicture
+                preload="none"
+                playsinline>
+           </video>`;
+
+    return `
+        <div class="vault-item-node">
+            <div class="vault-media-box">
+                ${videoPlayer}
             </div>
-        `;
-    }
+            <div class="vault-item-meta"><h4>${title}</h4></div>
+        </div>
+    `;
+}
 
     // Graceful placeholders when a file is missing, plus portrait video sizing.
     function attachMediaFallbacks(container) {

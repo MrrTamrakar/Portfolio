@@ -171,6 +171,21 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 .vault-item-node { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .vault-media-box { position: relative; width: 100%; padding-top: 56.25%; background: #000; overflow: hidden; }
 .vault-media-box video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: none; }
+/* YouTube Shorts - vertical player only */
+.vault-media-box:has(iframe) {
+    width: 100%;
+    padding-top: 177.78%;
+    position: relative;
+    background: #000;
+}
+
+.vault-media-box iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
 .vault-item-meta { padding: 0.9rem 1.1rem; }
 .vault-item-meta h4 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
 .media-fallback { position: absolute; inset: 0; display: grid; place-items: center; font-size: 2rem; opacity: 0.5; }

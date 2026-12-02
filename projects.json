@@ -64,14 +64,14 @@
         {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (12).jpg"}
       ],
       "videos": [
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (1).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (2).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (3).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (4).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (5).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (6).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (7).mp4"}
-      ],
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/v0a6Kr5EF08"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/OA0AbvSiJuA"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/zDCT3w4sxYo"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/HCZLLkTiIRo"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/fRGB1oxWjW8"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/O49jOmiaygo"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/17HHHZU7dUk"}
+],
       "motion": []
     },
     {
@@ -118,13 +118,13 @@
         {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (21).jpg"}
       ],
       "videos": [
-        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (1).mp4"},
-        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (2).mp4"},
-        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (3).mp4"},
-        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (4).mp4"},
-        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (5).mp4"},
-        {"title": "Rate Update Reel", "srcID": "Portfolio/Videos/Homeloans (6).mp4"}
-      ],
+  {"title": "Home Loans Reel", "srcID": "https://www.youtube.com/embed/B7-pQChv6HQ"},
+  {"title": "Home Loans Reel", "srcID": "https://www.youtube.com/embed/-Qs3Rb5htuI"},
+  {"title": "Home Loans Reel", "srcID": "https://www.youtube.com/embed/lkdyZHC4QxE"},
+  {"title": "Home Loans Reel", "srcID": "https://www.youtube.com/embed/Yk8bL972FBI"},
+  {"title": "Home Loans Reel", "srcID": "https://www.youtube.com/embed/LKuNA_LyIXs"},
+  {"title": "Rate Update Reel", "srcID": "https://www.youtube.com/embed/YSJCAzlnt6k"}
+],
       "motion": []
     },
     {
@@ -173,18 +173,18 @@
         {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (20).jpg"}
       ],
       "videos": [
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (1).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (2).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (3).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (4).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (5).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (6).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (7).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (8).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (9).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (10).mp4"},
-        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (11).mp4"}
-      ],
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/iGF4ewTKIdY"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/3eLIo04k1cQ"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/PCqGCZqIYCQ"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/orvGkMwqymM"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/kUjWboe_8kw"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/-whCEvmH11A"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/RAFuLWoZoiQ"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/_CRiFBeI4nU"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/jH1P7bdwPY0"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/itLbKQJAcGI"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/uyDFHbQrIMQ"}
+],
       "motion": []
     },
     {
@@ -215,10 +215,10 @@
         {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (22).jpg"}
       ],
       "videos": [
-        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (1).mp4"},
-        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (2).mp4"},
-        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (3).mp4"}
-      ],
+  {"title": "Tax & Accounting Reel", "srcID": "https://www.youtube.com/embed/KoqJJ1Lc0qI"},
+  {"title": "Tax & Accounting Reel", "srcID": "https://www.youtube.com/embed/_BufOWgf62U"},
+  {"title": "Tax & Accounting Reel", "srcID": "https://www.youtube.com/embed/TNkjMNsAqFI"}
+],
       "motion": []
     }
     ]
