@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+Portfolio/Videos/Goldcoast*.mp4 filter=lfs diff=lfs merge=lfs -text
+Portfolio/Videos/Homeloans*.mp4 filter=lfs diff=lfs merge=lfs -text
+Portfolio/Videos/Kumaripati*.mp4 filter=lfs diff=lfs merge=lfs -text
+Portfolio/Videos/Premium*.mp4 filter=lfs diff=lfs merge=lfs -text
