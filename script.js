@@ -124,16 +124,27 @@ document.addEventListener("DOMContentLoaded", () => {
     //      - every other string becomes a bullet under the nearest heading
     // =========================================================================
     const experienceDetailsData = {
+        trendcrafters: {
+            title: "Trend Crafters",
+            role: "Graphic Designer & Video Editor",
+            timeline: "Aug 2026 – Present",
+            achievements: [
+                "Designing social media posts, festive greetings and campaign graphics.",
+                "Editing short-form reels for 6+ clients.",
+                "Producing print materials such as flyers and banners, and supporting campaigns."
+            ],
+            letterAsset: null
+        },
         kaji: {
             title: "Kaji Production",
             role: "Graphic Designer, Motion Designer & Video Editor",
             timeline: "Apr 2026 – Sep 2026",
             achievements: [
-                "Directing the creative visual identity for high-profile promotional campaigns.",
-                "Managing complex project timelines and technical pacing adjustments.",
-                "Delivering designs and videos for multiple partner businesses, strengthening brand consistency for Miss Universe Nepal, Bennevis, Bruxelles and 361."
+                "Directed the creative visual identity for high-profile promotional campaigns.",
+                "Managed complex project timelines and technical pacing adjustments.",
+                "Delivered designs and videos for multiple partner businesses, strengthening brand consistency for Miss Universe Nepal, Bennevis, Bruxelles and 361."
             ],
-            letterAsset: null
+            letterAsset: { path: "assets/kajiproduction_letter.jpg", label: "View Kaji Experience Letter" }
         },
         paila: {
             title: "Paila Education Consultancy",

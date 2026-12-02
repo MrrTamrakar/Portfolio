@@ -404,3 +404,25 @@ button, .nav-route, .org-card, .marquee-tile, .graphic-media-box { touch-action:
 #main-content:focus { outline: none; }
 
 @media (max-width: 600px) { .glass-ui-logo-box, .skeleton-logo { width: 84px; height: 84px; border-radius: 20px; } }
+
+/* ---------- CV card (under Education) ---------- */
+.cv-card { margin-top: 2.25rem; display: grid; grid-template-columns: auto 1fr; gap: 0.9rem 1rem; align-items: center; background: linear-gradient(120deg, var(--surface), rgba(198, 161, 91, 0.08)); border: 1px solid var(--line); border-radius: 18px; padding: 1.2rem; transition: border-color var(--t-base) ease; }
+.cv-card:hover { border-color: rgba(198, 161, 91, 0.55); }
+.cv-card-icon { width: 48px; height: 48px; border-radius: 14px; background: rgba(198, 161, 91, 0.14); color: var(--gold); display: grid; place-items: center; }
+.cv-card-icon .nav-icon { width: 22px; height: 22px; }
+.cv-card h4 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.1rem; }
+.cv-card p { font-size: 0.9rem; color: var(--muted); }
+.cv-card-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.cv-btn { font-size: 0.92rem; font-weight: 600; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 999px; transition: background-color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), transform var(--t-fast) var(--ease-out); }
+.cv-btn:active { transform: scale(0.97); transition-duration: var(--t-press); }
+.cv-btn--view { background: var(--blue); color: #fff; }
+.cv-btn--view:hover { background: #2a90ff; }
+.cv-btn--download { border: 1px solid var(--line-strong); color: var(--text); }
+.cv-btn--download:hover { border-color: var(--gold); color: var(--gold); }
+@media (hover: none), (pointer: coarse) {
+    .cv-btn { min-height: 44px; display: inline-flex; align-items: center; }
+    .cv-btn--view:hover { background: var(--blue); }
+    .cv-btn--download:hover { border-color: var(--line-strong); color: var(--text); }
+    .cv-card:hover { border-color: var(--line); }
+}
+@media (max-width: 600px) { .cv-card-actions .cv-btn { flex: 1 1 0; justify-content: center; text-align: center; } }

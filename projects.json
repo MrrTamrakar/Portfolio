@@ -3,7 +3,7 @@
     "id": "personal",
     "organizationName": "Dipankar Tamrakar",
     "skillsScope": "Personal Creative Portfolio",
-    "shortOverview": "A organized showcase of independent design experiments, motion graphics reels, and branding concepts created outside of client work.",
+    "shortOverview": "An organized showcase of independent design experiments, motion graphics reels, and branding concepts created outside of client work.",
     "companySection": {
       "name": "Self-Initiated Projects",
       "workTypeTag": "Self-Initiated Projects",
@@ -22,7 +22,7 @@
         {"title": "Offers & Deals", "srcID": "Portfolio/Img/Mine/Mine12.png"},
         {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Mine/Mine13.png"},
         {"title": "Education Ads", "srcID": "Portfolio/Img/Mine/Mine14.png"},
-        {"title": "CFestive & Occasions", "srcID": "Portfolio/Img/Mine/Mine15.png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine15.png"},
         {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine16.png"},
         {"title": "Concept Work", "srcID": "Portfolio/Img/Mine/Mine17.png"},
         {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Mine/Mine18.png"}
@@ -40,10 +40,194 @@
     "clients": []
   },
   {
+    "id": "trendcrafters",
+    "organizationName": "Trend Crafters",
+    "skillsScope": "Graphic Designer & Video Editor",
+    "shortOverview": "Designing social media campaigns and editing short-form videos for education, finance, tax and sports clients.",
+    "companySection": null,
+    "clients": [
+    {
+      "name": "Success Education and Visa Services Gold Coast",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Visa & Migration Updates", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (1).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (2).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (3).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (4).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (5).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (6).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (7).jpg"},
+        {"title": "Migration & PR", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (8).jpg"},
+        {"title": "Migration & PR", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (9).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (10).jpg"},
+        {"title": "Migration & PR", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (11).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Gold Coast/Goldcoast (12).jpg"}
+      ],
+      "videos": [
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (1).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (2).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (3).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (4).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (5).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (6).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Goldcoast (7).mp4"}
+      ],
+      "motion": []
+    },
+    {
+      "name": "Gold Coast Gorkhas Cricket Club",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Tournament Promotion", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (1).jpg"},
+        {"title": "Match Announcement", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (2).jpg"},
+        {"title": "Player Engagement", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (3).jpg"},
+        {"title": "Thank You Post", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (4).jpg"},
+        {"title": "Squad Introduction", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (5).jpg"},
+        {"title": "Playing Squad", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (6).jpg"},
+        {"title": "Player Engagement", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (7).jpg"},
+        {"title": "Toss Update", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (8).jpg"},
+        {"title": "Upcoming Match", "srcID": "Portfolio/Img/Trend Crafters/Gorkha/Gorkha (9).jpg"}
+      ],
+      "videos": [],
+      "motion": []
+    },
+    {
+      "name": "Success Home Loans and Finance",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (1).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (2).jpg"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (3).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (4).jpg"},
+        {"title": "Market & Rate Updates", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (5).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (6).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (7).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (8).jpg"},
+        {"title": "Market & Rate Updates", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (9).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (10).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (11).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (12).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (13).jpg"},
+        {"title": "Market & Rate Updates", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (14).jpg"},
+        {"title": "Market & Rate Updates", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (15).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (16).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (17).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (18).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (19).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (20).jpg"},
+        {"title": "Home Loan Education", "srcID": "Portfolio/Img/Trend Crafters/Home Loans/Homeloans (21).jpg"}
+      ],
+      "videos": [
+        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (1).mp4"},
+        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (2).mp4"},
+        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (3).mp4"},
+        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (4).mp4"},
+        {"title": "Home Loan Reel", "srcID": "Portfolio/Videos/Homeloans (5).mp4"},
+        {"title": "Rate Update Reel", "srcID": "Portfolio/Videos/Homeloans (6).mp4"}
+      ],
+      "motion": []
+    },
+    {
+      "name": "Janakpur Bolts",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Sponsorship & Partnerships", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (1).jpg"},
+        {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (2).jpg"},
+        {"title": "Contests & Giveaways", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (3).jpg"},
+        {"title": "Sponsorship & Partnerships", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (4).jpg"},
+        {"title": "Contests & Giveaways", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (5).jpg"},
+        {"title": "Contests & Giveaways", "srcID": "Portfolio/Img/Trend Crafters/Janakpur/Janakpur (6).jpg"}
+      ],
+      "videos": [],
+      "motion": []
+    },
+    {
+      "name": "Success Education and Visa Services",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (1).gif"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (1).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (1).png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (2).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (2).png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (3).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (3).png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (4).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (4).png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (5).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (5).png"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (6).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (7).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (8).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (9).jpg"},
+        {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (10).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (11).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (12).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (13).jpg"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (14).jpg", "group": "Printing Materials"},
+        {"title": "Banner Design", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (15).jpg", "group": "Printing Materials"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (16).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (17).jpg"},
+        {"title": "Visa Processing", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (18).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (19).jpg"},
+        {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Trend Crafters/Kumaripati/Kumaripati (20).jpg"}
+      ],
+      "videos": [
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (1).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (2).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (3).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (4).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (5).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (6).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (7).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (8).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (9).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (10).mp4"},
+        {"title": "Education Consultancy Reel", "srcID": "Portfolio/Videos/Kumaripati (11).mp4"}
+      ],
+      "motion": []
+    },
+    {
+      "name": "Premium Books and Taxes",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (1).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (2).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (3).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (4).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (5).jpg"},
+        {"title": "Community Awareness", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (6).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (7).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (8).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (9).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (10).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (11).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (12).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (13).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (14).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (15).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (16).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (17).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (18).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (19).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (20).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (21).jpg"},
+        {"title": "Tax & Accounting Tips", "srcID": "Portfolio/Img/Trend Crafters/Premium/Premium (22).jpg"}
+      ],
+      "videos": [
+        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (1).mp4"},
+        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (2).mp4"},
+        {"title": "Tax & Accounting Reel", "srcID": "Portfolio/Videos/Premium (3).mp4"}
+      ],
+      "motion": []
+    }
+    ]
+  },
+  {
     "id": "kaji",
     "organizationName": "Kaji Production",
     "skillsScope": "Graphic Designer, Motion Designer & Video Editor",
-    "shortOverview": "Editing high-quality videos, managing motion graphics timelines, and designing promotional campaign visuals.",
+    "shortOverview": "Edited high-quality videos, managing motion graphics timelines, and designing promotional campaign visuals.",
     "companySection": {
       "name": "Kaji Production",
       "workTypeTag": "Company Work",
@@ -150,7 +334,7 @@
     "id": "kashyap",
     "organizationName": "Kashyap Advisors",
     "skillsScope": "Graphic Design & Video Editing",
-    "shortOverview": "Designing promotional visuals, printing materials, and editing high-quality videos for social media.",
+    "shortOverview": "Designed promotional visuals, printing materials, and editing high-quality videos for social media.",
     "companySection": {
       "name": "Kashyap Advisors",
       "workTypeTag": "Digital & Print Design",
@@ -208,7 +392,7 @@
     "id": "paila",
     "organizationName": "Paila Education Consultancy",
     "skillsScope": "Video Editing & Graphic Design",
-    "shortOverview": "Producing easy-to-understand educational and promotional videos and high-end graphic visuals.",
+    "shortOverview": "Produced easy-to-understand educational and promotional videos and high-end graphic visuals.",
     "companySection": {
       "name": "Paila Education Consultancy",
       "workTypeTag": "Educational Campaign Design",
@@ -239,7 +423,7 @@
     "id": "craftalaya",
     "organizationName": "Craftalaya",
     "skillsScope": "Video Editing & Graphic Design",
-    "shortOverview": "Managing multi-client commercial media production and coordinating high-impact design assets to scale diverse brand reach.",
+    "shortOverview": "Managed multi-client commercial media production and coordinating high-impact design assets to scale diverse brand reach.",
     "companySection": {
       "name": "Craftalaya",
       "workTypeTag": "Company Work",
@@ -313,7 +497,7 @@
     "id": "sprachschule",
     "organizationName": "Sprachschule Kathmandu",
     "skillsScope": "Motion Graphics & Graphic Design",
-    "shortOverview": "Directing digital media workflows and designing cohesive layout packages for high-visibility promotional content.",
+    "shortOverview": "Directed digital media workflows and designing cohesive layout packages for high-visibility promotional content.",
     "companySection": {
       "name": "Sprachschule Kathmandu",
       "workTypeTag": "Digital & Print Design",

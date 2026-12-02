@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261202">
+    <link rel="stylesheet" href="style.css?v=20261203">
 </head>
 <body>
 
@@ -150,6 +150,16 @@
 
                         <div class="timeline-node">
                             <div class="node-meta-row">
+                                <span class="node-status-tag current">Current role</span>
+                                <span class="node-timeline-date">Aug 2026 – Present</span>
+                            </div>
+                            <h4>Trend Crafters</h4>
+                            <div class="node-role">Graphic Designer &amp; Video Editor</div>
+                            <button class="expand-details-btn" data-exp="trendcrafters">Read details</button>
+                        </div>
+
+                        <div class="timeline-node">
+                            <div class="node-meta-row">
                                 <span class="node-status-tag verified">Verified work</span>
                                 <span class="node-timeline-date">Apr 2026 – Sep 2026</span>
                             </div>
@@ -225,6 +235,21 @@
                             <p class="node-details">Major: Management</p>
                         </div>
 
+                    </div>
+
+                    <!-- CV: view in a new tab or download -->
+                    <div class="cv-card">
+                        <div class="cv-card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" class="nav-icon"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg>
+                        </div>
+                        <div class="cv-card-text">
+                            <h4>Curriculum Vitae</h4>
+                            <p>Full work history, education and skills in one PDF.</p>
+                        </div>
+                        <div class="cv-card-actions">
+                            <a class="cv-btn cv-btn--view" href="assets/Dipankar%20Tamrakar%20CV.pdf" target="_blank" rel="noopener">View CV</a>
+                            <a class="cv-btn cv-btn--download" href="assets/Dipankar%20Tamrakar%20CV.pdf" download="Dipankar Tamrakar CV.pdf">Download</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -360,6 +385,6 @@
         <img id="lightbox-img" class="lightbox-img" src="" alt="Full size graphic preview" draggable="false">
     </div>
 
-    <script src="script.js?v=20261202"></script>
+    <script src="script.js?v=20261203"></script>
 </body>
 </html>
