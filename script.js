@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
             timeline: "Aug 2026 – Present",
             achievements: [
                 "Designing social media posts, festive greetings and campaign graphics.",
-                "Editing short-form reels for 6+ clients.",
+                "Editing short-form reels for four clients.",
                 "Producing print materials such as flyers and banners, and supporting campaigns."
             ],
             letterAsset: null
@@ -596,7 +596,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         animateStatCount(container.querySelector(".category-stat-number"));
         attachMediaFallbacks(container);
-        setupLazyVideoLoading(container);
         setupScrollReveal(container);
         renderedCategories[category] = true;
     }
@@ -694,40 +693,76 @@ document.addEventListener("DOMContentLoaded", () => {
         `;
     }
 
-    
-function buildVideoTile(asset) {
-    const src = esc(asset.srcID);
-    const title = esc(asset.title);
+    // ---- Videos: YouTube only. Each tile starts as a thumbnail and the real player
+    // loads on click, so a page with dozens of reels stays light and fast. ----
+    const YT_HOSTS = new Set(["www.youtube.com", "youtube.com", "www.youtube-nocookie.com"]);
 
-    const isYouTube = src.includes("youtube.com/embed/");
+    function parseYouTubeId(raw) {
+        try {
+            const u = new URL(String(raw), window.location.href);
+            if (u.protocol !== "https:" || !YT_HOSTS.has(u.hostname)) return null;
+            const m = u.pathname.match(/^\/embed\/([A-Za-z0-9_-]{11})\/?$/);
+            return m ? m[1] : null;
+        } catch (err) { return null; }
+    }
 
-    const videoPlayer = isYouTube
-        ? `<iframe
-                src="${src}"
-                title="${title}"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-                loading="lazy">
-           </iframe>`
-        : `<video
-                data-src="${src}"
-                controls
-                controlsList="nodownload noremoteplayback"
-                disablePictureInPicture
-                preload="none"
-                playsinline>
-           </video>`;
-
-    return `
-        <div class="vault-item-node">
-            <div class="vault-media-box">
-                ${videoPlayer}
+    function buildVideoTile(asset) {
+        const id = parseYouTubeId(asset.srcID);
+        if (!id) {
+            console.warn("Skipped a video: not a valid YouTube embed link.", asset.title, asset.srcID);
+            return "";
+        }
+        const title = esc(asset.title);
+        // Optional "ratio": "16:9" (or "1:1", "4:5" ...) in projects.json. Default is vertical 9:16.
+        let landscape = "", boxStyle = "";
+        const rm = /^(\d{1,2}):(\d{1,2})$/.exec(String(asset.ratio || ""));
+        if (rm && +rm[1] > 0 && +rm[2] > 0) {
+            boxStyle = ` style="padding-top:${((+rm[2] / +rm[1]) * 100).toFixed(2)}%"`;
+            if (+rm[1] > +rm[2]) landscape = " is-landscape";
+        }
+        return `
+            <div class="vault-item-node${landscape}">
+                <div class="vault-media-box yt-box is-ready"${boxStyle}>
+                    <button type="button" class="yt-facade" data-yt="${id}" data-title="${title}" aria-label="Play video: ${title}">
+                        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" decoding="async" draggable="false">
+                        <span class="yt-play" aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="vault-item-meta"><h4>${title}</h4></div>
             </div>
-            <div class="vault-item-meta"><h4>${title}</h4></div>
-        </div>
-    `;
-}
+        `;
+    }
+
+    let activeVideoBox = null;
+    function stopActiveVideo() {
+        if (activeVideoBox && activeVideoBox._facade) {
+            activeVideoBox.replaceChildren(activeVideoBox._facade);
+            activeVideoBox.classList.remove("is-playing");
+        }
+        activeVideoBox = null;
+    }
+
+    document.addEventListener("click", (e) => {
+        const facade = e.target.closest(".yt-facade");
+        if (!facade) return;
+        const box = facade.parentElement;
+        if (!box || !/^[A-Za-z0-9_-]{11}$/.test(facade.dataset.yt || "")) return;
+        stopActiveVideo();
+
+        const frame = document.createElement("iframe");
+        frame.src = `https://www.youtube-nocookie.com/embed/${facade.dataset.yt}?autoplay=1&playsinline=1&rel=0`;
+        frame.title = facade.dataset.label || facade.dataset.title || "Video";
+        frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox");
+
+        box._facade = facade;
+        box.classList.add("is-playing");
+        box.replaceChildren(frame);
+        activeVideoBox = box;
+        frame.focus({ preventScroll: true });
+    });
 
     // Graceful placeholders when a file is missing, plus portrait video sizing.
     function attachMediaFallbacks(container) {
@@ -751,24 +786,14 @@ function buildVideoTile(asset) {
             }, { once: true });
         });
 
-        container.querySelectorAll(".vault-media-box video").forEach(video => {
-            video.addEventListener("loadedmetadata", () => { if (video.parentElement) video.parentElement.classList.add("is-ready"); }, { once: true });
-            video.addEventListener("error", () => {
-                const box = video.parentNode;
-                if (box) { box.classList.add("is-ready"); box.innerHTML = '<div class="media-fallback">🎬</div>'; }
-            }, { once: true });
-
-            video.addEventListener("loadedmetadata", () => {
-                const box = video.parentElement;
-                if (!box || !video.videoWidth || !video.videoHeight) return;
-                const ratio = video.videoWidth / video.videoHeight;
-                if (ratio < 1) {
-                    // Portrait / square reels keep their real aspect ratio, uncropped.
-                    box.style.paddingTop = `${(1 / ratio) * 100}%`;
-                    video.style.objectFit = "contain";
-                    box.style.background = "#000";
-                }
-            });
+        // Unique, readable names for each video button ("Education Reel, video 3 of 11").
+        const facades = container.querySelectorAll(".yt-facade");
+        facades.forEach((f, i) => {
+            const label = `${f.dataset.title}, video ${i + 1} of ${facades.length}`;
+            f.dataset.label = label;
+            f.setAttribute("aria-label", `Play ${label}`);
+            const thumb = f.querySelector("img");
+            if (thumb) thumb.addEventListener("error", () => { thumb.style.visibility = "hidden"; }, { once: true });
         });
     }
 
@@ -817,7 +842,6 @@ function buildVideoTile(asset) {
         }
 
         attachMediaFallbacks(sectionsContainer);
-        setupLazyVideoLoading(sectionsContainer);
         setupScrollReveal(sectionsContainer);
         buildDedicatedMiniNav(sectionsContainer);
     }
@@ -882,32 +906,6 @@ function buildVideoTile(asset) {
         }, { threshold: 0.08, rootMargin: "0px 0px -60px 0px" });
 
         elements.forEach(el => observer.observe(el));
-    }
-
-    function setupLazyVideoLoading(container) {
-        const videos = container.querySelectorAll("video[data-src]");
-        if (!videos.length) return;
-
-        if (!("IntersectionObserver" in window)) {
-            videos.forEach(v => { v.src = v.dataset.src; v.removeAttribute("data-src"); });
-            return;
-        }
-
-        const observer = new IntersectionObserver((entries, obs) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const video = entry.target;
-                    if (video.dataset.src) {
-                        video.src = video.dataset.src;
-                        video.removeAttribute("data-src");
-                        video.preload = "metadata";
-                    }
-                    obs.unobserve(video);
-                }
-            });
-        }, { rootMargin: "200px 0px" });
-
-        videos.forEach(v => observer.observe(v));
     }
 
     let dedicatedPushed = false;
@@ -1169,30 +1167,6 @@ function buildVideoTile(asset) {
     setupScrollReveal(document);
 
     // =========================================================================
-    // 13. MEDIA PROTECTION — no right-click save, no dragging, no long-press
-    // =========================================================================
-    document.addEventListener("contextmenu", (e) => {
-        if (e.target.tagName === "IMG" || e.target.tagName === "VIDEO") e.preventDefault();
-    });
-    document.addEventListener("dragstart", (e) => {
-        if (e.target.tagName === "IMG" || e.target.tagName === "VIDEO") e.preventDefault();
-    });
-
-    let touchHoldTimer = null;
-    document.addEventListener("touchstart", (e) => {
-        if (e.target.tagName === "IMG" || e.target.tagName === "VIDEO") {
-            const target = e.target;
-            touchHoldTimer = setTimeout(() => {
-                target.style.pointerEvents = "none";
-                setTimeout(() => { target.style.pointerEvents = ""; }, 50);
-            }, 450);
-        }
-    }, { passive: true });
-    const clearHold = () => { if (touchHoldTimer) { clearTimeout(touchHoldTimer); touchHoldTimer = null; } };
-    document.addEventListener("touchend", clearHold, { passive: true });
-    document.addEventListener("touchmove", clearHold, { passive: true });
-
-    // =========================================================================
     // 14. BRAND MOTION — cursor-reactive dot grid + scrolling work marquee
     // =========================================================================
     (function initDotGrid() {
@@ -1253,10 +1227,10 @@ function buildVideoTile(asset) {
                 const sections = [org.companySection].concat(org.clients || []);
                 sections.forEach(s => (s && s.graphics || []).forEach(a => { if (!isPrintingAsset(a)) pool.push(a); }));
             });
-            const step = Math.max(1, Math.floor(pool.length / 16));
-            const picks = pool.filter((_, i) => i % step === 0).slice(0, 16);
+            const step = Math.max(1, Math.floor(pool.length / 12));
+            const picks = pool.filter((_, i) => i % step === 0).slice(0, 12);
             if (picks.length < 6) return;
-            const tile = (a) => `<div class="marquee-tile" data-zoom="${esc(a.srcID)}" data-title="${esc(a.title)}" role="button" tabindex="0" aria-label="Open ${esc(a.title)}"><img src="${esc(a.srcID)}" alt="${esc(a.title)}" draggable="false"></div>`;
+            const tile = (a) => `<div class="marquee-tile" data-zoom="${esc(a.srcID)}" data-title="${esc(a.title)}" role="button" tabindex="0" aria-label="Open ${esc(a.title)}"><img src="${esc(a.srcID)}" alt="${esc(a.title)}" draggable="false" decoding="async" fetchpriority="low"></div>`;
             const half = Math.ceil(picks.length / 2);
             const rows = [picks.slice(0, half), picks.slice(half)];
             band.innerHTML = rows.map(r => {
@@ -1270,7 +1244,7 @@ function buildVideoTile(asset) {
             const imgs = Array.from(band.querySelectorAll("img"));
             Promise.race([
                 Promise.all(imgs.map(i => i.decode().catch(() => {}))),
-                new Promise(r => setTimeout(r, 4000))
+                new Promise(r => setTimeout(r, 3000))
             ]).then(() => band.classList.add("is-running"));
 
             if (prefersReducedMotion) return;

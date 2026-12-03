@@ -29,12 +29,12 @@
       ],
       "videos": [],
       "motion": [
-        {"title": "Google Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity1.mp4"},
-        {"title": "Esports Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity2.mp4"},
-        {"title": "Esports Logo Reveal", "srcID": "Portfolio/Videos/Mycreativity3.mp4"},
-        {"title": "Today Yogurt Reel", "srcID": "Portfolio/Videos/Mycreativity4.mp4"},
-        {"title": "Orange Juice Reel", "srcID": "Portfolio/Videos/Mycreativity5.mp4"},
-        {"title": "UHT Fresh Milk Reel", "srcID": "Portfolio/Videos/Mycreativity6.mp4"}
+        {"title": "Google Logo Reveal", "srcID": "https://www.youtube.com/embed/bU1jWjOQDjU", "ratio": "16:9"},
+        {"title": "Esports Logo Reveal", "srcID": "https://www.youtube.com/embed/GnDRQpULycU", "ratio": "16:9"},
+        {"title": "Esports Logo Reveal", "srcID": "https://www.youtube.com/embed/F50VCf4uofc", "ratio": "16:9"},
+        {"title": "Today Yogurt Reel", "srcID": "https://www.youtube.com/embed/h_tO0k-TIxA", "ratio": "16:9"},
+        {"title": "Orange Juice Reel", "srcID": "https://www.youtube.com/embed/qjA6jaMgOqQ"},
+        {"title": "UHT Fresh Milk Reel", "srcID": "https://www.youtube.com/embed/Swu_t8rYRzk"}
       ]
     },
     "clients": []
@@ -236,7 +236,7 @@
         {"title": "Festive & Occasions", "srcID": "Portfolio/Img/Kaji/Kaji2.png"}
       ],
       "videos": [
-        {"title": "Festive & Occasions Reel", "srcID": "Portfolio/Videos/Kaji.mp4"}
+        {"title": "Festive & Occasions Reel", "srcID": "https://www.youtube.com/embed/gA7r-bk7dz0"}
       ],
       "motion": []
     },
@@ -254,7 +254,7 @@
       ],
       "videos": [],
       "motion": [
-        {"title": "Product Advertising Reel", "srcID": "Portfolio/Videos/Bennevis.mp4"}
+        {"title": "Product Advertising Reel", "srcID": "https://www.youtube.com/embed/bbOagEYsdak"}
       ]
     },
     {
@@ -275,11 +275,11 @@
         {"title": "Chocolates & Confectionery", "srcID": "Portfolio/Img/Kaji/Bruxelles12.png"}
       ],
       "videos": [
-        {"title": "Chocolates & Confectionery Reel", "srcID": "Portfolio/Videos/Bruxelles.mp4"},
-        {"title": "Festive & Occasions Reel", "srcID": "Portfolio/Videos/Bruxelles1.mp4"}
+        {"title": "Chocolates & Confectionery Reel", "srcID": "https://www.youtube.com/embed/z_tiW2Xt3iA"},
+        {"title": "Festive & Occasions Reel", "srcID": "https://www.youtube.com/embed/4EYwlELFPEo"}
       ],
       "motion": [
-        {"title": "Chocolates & Confectionery Reel", "srcID": "Portfolio/Videos/Bruxelles2.mp4"}
+        {"title": "Chocolates & Confectionery Reel", "srcID": "https://www.youtube.com/embed/hSDHd16nht8"}
       ]
     },
     {
@@ -312,8 +312,8 @@
       ],
       "videos": [],
       "motion": [
-        {"title": "Pageants & Events Reel", "srcID": "Portfolio/Videos/MissUniverse.mp4"},
-        {"title": "Pageants & Events Reel", "srcID": "Portfolio/Videos/MissUniverse1.mp4"}
+        {"title": "Pageants & Events Reel", "srcID": "https://www.youtube.com/embed/GpIdnguyKBE"},
+        {"title": "Pageants & Events Reel", "srcID": "https://www.youtube.com/embed/_e7ROYuBgCE"}
       ]
     },
     {
@@ -374,15 +374,15 @@
         {"title": "Congratulatory & Celebratory", "srcID": "Portfolio/Img/Kashyap/Printing/Tulsipur.png", "group": "Printing Materials"}
       ],
       "videos": [
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap1.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap2.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap3.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap4.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap5.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap6.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap7.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Kashyap8.mp4"}
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/eCapioNt1qk"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/EKIPVCQ3AJU"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/-TCfMKYtWCs"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/qtdl_2Pk_ZI"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/uhsfK-N1nI4"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/l1kNszjcwoM"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/NRbmyrZk-ag"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/TYxlGnZDbUk"},
+         {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/1FpmZ7GLokU"}
       ],
       "motion": []
     },
@@ -409,12 +409,12 @@
         {"title": "Study Abroad Ads", "srcID": "Portfolio/Img/Paila/Paila10.png"}
       ],
       "videos": [
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila1.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila2.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila3.mp4"},
-        {"title": "Consultancy Reel", "srcID": "Portfolio/Videos/Paila4.mp4"}
-      ],
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/EwY4zcwqJ8A"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/ckOvneNxA0s"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/VTd0hkLa7SM"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/UM1eK8c1jtY"},
+  {"title": "Education Consultancy Reel", "srcID": "https://www.youtube.com/embed/egVDOc9nmtQ"}
+],
       "motion": []
     },
     "clients": []
@@ -436,9 +436,9 @@
         {"title": "Tech & Agency", "srcID": "Portfolio/Img/Craftalaya/Craftalaya6.png"}
       ],
       "videos": [
-        {"title": "Agency Reel", "srcID": "Portfolio/Videos/Craftalaya.mp4"},
-        {"title": "Agency Reel", "srcID": "Portfolio/Videos/Craftalaya1.mp4"}
-      ],
+  {"title": "Agency Reel", "srcID": "https://www.youtube.com/embed/rbRDHRtknjM"},
+  {"title": "Agency Reel", "srcID": "https://www.youtube.com/embed/AQeeday6QOs"}
+],
       "motion": []
     },
     "clients": [
@@ -525,9 +525,9 @@
       ],
       "videos": [],
       "motion": [
-        {"title": "Sprachschule Logo Reveal", "srcID": "Portfolio/Videos/sprachschule-logo-reveal.mp4"},
-        {"title": "Treasure Hunt Intro", "srcID": "Portfolio/Videos/Sprachschule-motion.mp4"},
-        {"title": "Sprach Talks Intro", "srcID": "Portfolio/Videos/Sprrachschule-motionn.mp4"}
+        {"title": "Sprachschule Logo Reveal", "srcID": "https://www.youtube.com/embed/9I9574T23jE", "ratio": "16:9"},
+        {"title": "Treasure Hunt Intro", "srcID": "https://www.youtube.com/embed/YvdX_QaO-Zc", "ratio": "16:9"},
+        {"title": "Sprach Talks Intro", "srcID": "https://www.youtube.com/embed/uPfPBxeIvI8", "ratio": "16:9"}
       ]
     },
     "clients": []
