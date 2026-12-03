@@ -121,6 +121,8 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 .marquee-tile { flex: 0 0 auto; height: clamp(150px, 20vw, 230px); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); cursor: zoom-in; transition: border-color 0.25s, transform 0.3s var(--ease); }
 .marquee-tile:hover { border-color: var(--gold); transform: scale(1.03); }
 .marquee-tile img { height: 100%; width: auto; display: block; }
+.marquee-tile.is-loading { aspect-ratio: 4 / 5; background: var(--surface-2); }
+.marquee-tile.is-loading img { opacity: 0; }
 
 /* ---------- Organisation cards ---------- */
 .org-responsive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.25rem; }

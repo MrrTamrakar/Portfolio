@@ -1291,7 +1291,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 track.className = "marquee-track";
                 el.appendChild(track);
                 band.appendChild(el);
-                return { el, track, items, next: 0, offset: 0, loading: false, speed: i ? 32 : 40, sign: i ? 1 : -1 };
+                return { el, track, items, next: 0, offset: 0, speed: i ? 32 : 40, sign: i ? 1 : -1 };
             });
 
             // Reduced motion: no sliding, just a strip the visitor can scroll.
@@ -1309,26 +1309,31 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            // Only enough tiles to cover the screen exist at once; images load just before they slide in.
+            // Only enough tiles to cover the screen exist at once. Placeholders appear
+            // straight away and their images download side by side.
             function fill(row) {
-                if (row.loading || !row.items.length) return;
-                if (row.track.offsetWidth - row.offset > row.el.offsetWidth + 400) {
+                const target = row.el.offsetWidth + 400;
+                while (row.items.length && row.el.offsetWidth && row.track.offsetWidth - row.offset <= target) {
+                    const a = row.items[row.next];
+                    row.next = (row.next + 1) % row.items.length;
+                    const img = new Image();
+                    img.decoding = "async";
+                    const tile = makeTile(a, img);
+                    tile.classList.add("is-loading");
+                    img.onload = () => tile.classList.remove("is-loading");
+                    img.onerror = () => {                       // skip missing files
+                        const at = row.items.indexOf(a);
+                        if (at > -1) {
+                            row.items.splice(at, 1);
+                            if (at < row.next) row.next--;
+                            if (row.next >= row.items.length) row.next = 0;
+                        }
+                        tile.remove();
+                    };
+                    img.src = a.srcID;
+                    row.track.appendChild(tile);
                     band.classList.add("is-running");
-                    return;
                 }
-                row.loading = true;
-                const a = row.items[row.next];
-                row.next = (row.next + 1) % row.items.length;
-                const img = new Image();
-                img.decoding = "async";
-                img.onload = () => { row.track.appendChild(makeTile(a, img)); row.loading = false; fill(row); };
-                img.onerror = () => {
-                    row.items.splice(row.items.indexOf(a), 1);          // skip missing files
-                    row.next = row.items.length ? (row.next + row.items.length - 1) % row.items.length : 0;
-                    row.loading = false;
-                    fill(row);
-                };
-                img.src = a.srcID;
             }
 
             let paused = false, visible = true, last = 0;
