@@ -113,13 +113,11 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 .hero-editorial-compact .availability-tag, .about-text-side .availability-tag, .contact-info-side .availability-tag { display: none; }
 
 /* ---------- Marquee (work reel with scroll parallax) ---------- */
-.marquee-band { margin: 0 calc(50% - 50vw) 3.5rem; overflow: hidden; display: grid; gap: 1rem; padding: 0.5rem 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-band { margin: 0 calc(50% - 50vw) 3.5rem; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 0.5rem 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .marquee-band:empty { display: none; }
+.marquee-row { min-height: clamp(150px, 20vw, 230px); }
 .marquee-row { margin: 0 -320px; will-change: transform; }
-.marquee-track { display: flex; gap: 1rem; width: max-content; animation: marquee 70s linear infinite; }
-.marquee-row:nth-child(even) .marquee-track { animation-direction: reverse; animation-duration: 85s; }
-.marquee-band:hover .marquee-track { animation-play-state: paused; }
-@keyframes marquee { to { transform: translateX(calc(-50% - 0.5rem)); } }
+.marquee-track { display: flex; gap: 1rem; width: max-content; will-change: transform; }
 .marquee-tile { flex: 0 0 auto; height: clamp(150px, 20vw, 230px); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); cursor: zoom-in; transition: border-color 0.25s, transform 0.3s var(--ease); }
 .marquee-tile:hover { border-color: var(--gold); transform: scale(1.03); }
 .marquee-tile img { height: 100%; width: auto; display: block; }
@@ -300,7 +298,6 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     .intro-mark-ring { stroke-dashoffset: 0; }
-    .marquee-track { transform: none; }
     .marquee-band { overflow-x: auto; }
 }
 
@@ -346,12 +343,9 @@ body.bg-anim-paused .blob { animation-play-state: paused; }
 .lightbox-overlay.is-loading .lightbox-img { opacity: 0; }
 .lightbox-overlay.is-loading::after { content: ""; position: absolute; width: 36px; height: 36px; border: 3px solid var(--line-strong); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; }
 
-/* Marquee waits for its images so the loop never jumps. */
+/* Marquee fades in once the first images have loaded. */
 .marquee-band { opacity: 0; transition: opacity 0.5s ease; }
 .marquee-band.is-running { opacity: 1; }
-.marquee-track { animation-play-state: paused; }
-.marquee-band.is-running .marquee-track { animation-play-state: running; }
-.marquee-band.is-running:hover .marquee-track { animation-play-state: paused; }
 
 @media (prefers-reduced-motion: reduce) {
     .skeleton-logo::after, .skeleton-line::after, .skeleton-tile::after, .skeleton-head::after,
@@ -404,7 +398,6 @@ button, .nav-route, .org-card, .marquee-tile, .graphic-media-box { touch-action:
     .org-card:hover { transform: none; border-color: var(--line); }
     .org-card:hover::before { opacity: 0; }
     .marquee-tile:hover { transform: none; border-color: var(--line); }
-    .marquee-band.is-running:hover .marquee-track { animation-play-state: running; }
     .graphic-item-node:hover { border-color: var(--line); }
     .graphic-item-node:hover .graphic-media-box img { transform: none; }
     .nav-route:hover { background: transparent; color: var(--muted); }

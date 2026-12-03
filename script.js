@@ -277,6 +277,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let lastFocused = null;
 
+    // Each open popup gets its own history entry, so the phone's Back button
+    // closes the popup instead of leaving the page.
+    let overlayDepth = 0, overlayClosing = false;
+    function pushOverlay() {
+        overlayDepth++;
+        history.pushState(Object.assign({}, history.state, { overlay: overlayDepth }), "");
+    }
+    function dismissOverlay(modal, hide) {
+        if (!modal || !modal.classList.contains("active") || overlayClosing) return;
+        if (history.state && history.state.overlay) { overlayClosing = true; history.back(); }
+        else hide();
+    }
+    // Registered before the router's popstate handler, so it can stop the page re-rendering.
+    window.addEventListener("popstate", (event) => {
+        overlayClosing = false;
+        const depth = (event.state && event.state.overlay) || 0;
+        if (depth >= overlayDepth && !depth) return;
+        event.stopImmediatePropagation();
+        while (overlayDepth > depth) {
+            if (lightboxModal.classList.contains("active")) hideLightbox();
+            else if (credModal.classList.contains("active")) hideCredential();
+            else hideDetails();
+            overlayDepth--;
+        }
+    });
+
     function anyModalOpen() {
         return [detailsModal, credModal, lightboxModal]
             .some(m => m && m.classList.contains("active"));
@@ -309,36 +335,38 @@ document.addEventListener("DOMContentLoaded", () => {
             modalActionArea.appendChild(btn);
         }
 
+        if (!detailsModal.classList.contains("active")) pushOverlay();
         detailsModal.classList.add("active");
         syncBodyScroll();
         const closeBtn = detailsModal.querySelector(".document-close-btn");
         if (closeBtn) closeBtn.focus({ preventScroll: true });
     };
 
-    window.closeDetailsModal = function () {
-        if (!detailsModal || !detailsModal.classList.contains("active")) return;
+    window.closeDetailsModal = () => dismissOverlay(detailsModal, hideDetails);
+    function hideDetails() {
         detailsModal.classList.remove("active");
         syncBodyScroll();
         if (lastFocused && !anyModalOpen()) lastFocused.focus({ preventScroll: true });
-    };
+    }
 
     window.openCredentialModal = function (imagePath, titleText) {
         if (!credModal || !credImg || !credTitle) return;
         credImg.src = imagePath;
         credImg.alt = titleText || "Experience letter";
         credTitle.textContent = titleText || "Document";
+        if (!credModal.classList.contains("active")) pushOverlay();
         credModal.classList.add("active");
         syncBodyScroll();
         const cb = credModal.querySelector(".document-close-btn");
         if (cb) cb.focus({ preventScroll: true });
     };
 
-    window.closeCredentialModal = function () {
-        if (!credModal || !credModal.classList.contains("active")) return;
+    window.closeCredentialModal = () => dismissOverlay(credModal, hideCredential);
+    function hideCredential() {
         credModal.classList.remove("active");
         syncBodyScroll();
         setTimeout(() => { if (credImg && !credModal.classList.contains("active")) credImg.src = ""; }, 400);
-    };
+    }
 
     window.openImageLightbox = function (imagePath, titleText) {
         if (!lightboxModal || !lightboxImg) return;
@@ -347,19 +375,20 @@ document.addEventListener("DOMContentLoaded", () => {
         lightboxImg.onload = lightboxImg.onerror = () => lightboxModal.classList.remove("is-loading");
         lightboxImg.src = imagePath;
         lightboxImg.alt = titleText || "Full size graphic preview";
+        if (!lightboxModal.classList.contains("active")) pushOverlay();
         lightboxModal.classList.add("active");
         syncBodyScroll();
         const lb = lightboxModal.querySelector(".lightbox-close-btn");
         if (lb) lb.focus({ preventScroll: true });
     };
 
-    window.closeImageLightbox = function () {
-        if (!lightboxModal || !lightboxModal.classList.contains("active")) return;
+    window.closeImageLightbox = () => dismissOverlay(lightboxModal, hideLightbox);
+    function hideLightbox() {
         lightboxModal.classList.remove("active");
         syncBodyScroll();
         if (lastFocused && lastFocused.focus && !anyModalOpen()) lastFocused.focus({ preventScroll: true });
         setTimeout(() => { if (lightboxImg && !lightboxModal.classList.contains("active")) lightboxImg.src = ""; }, 350);
-    };
+    }
 
     // Click on the backdrop closes; clicks inside the panel do not.
     [detailsModal, credModal].forEach(overlay => {
@@ -1221,41 +1250,128 @@ document.addEventListener("DOMContentLoaded", () => {
     (function initMarquee() {
         const band = document.getElementById("work-marquee");
         if (!band) return;
+
+        function makeTile(a, img) {
+            const t = document.createElement("div");
+            t.className = "marquee-tile";
+            t.dir = "ltr";
+            t.dataset.zoom = a.srcID;
+            t.dataset.title = a.title;
+            t.setAttribute("role", "button");
+            t.setAttribute("tabindex", "0");
+            t.setAttribute("aria-label", `Open ${a.title}`);
+            img.alt = a.title;
+            img.draggable = false;
+            t.appendChild(img);
+            return t;
+        }
+
         projectsDataPromise.then((orgs) => {
-            const pool = [];
+            // Every non-print graphic in projects.json, each file once. New uploads are picked up automatically.
+            const unique = new Map();
             orgs.forEach(org => {
-                const sections = [org.companySection].concat(org.clients || []);
-                sections.forEach(s => (s && s.graphics || []).forEach(a => { if (!isPrintingAsset(a)) pool.push(a); }));
+                [org.companySection].concat(org.clients || []).forEach(s =>
+                    (s && s.graphics || []).forEach(a => { if (!isPrintingAsset(a)) unique.set(a.srcID, a); }));
             });
-            const step = Math.max(1, Math.floor(pool.length / 12));
-            const picks = pool.filter((_, i) => i % step === 0).slice(0, 12);
-            if (picks.length < 6) return;
-            const tile = (a) => `<div class="marquee-tile" data-zoom="${esc(a.srcID)}" data-title="${esc(a.title)}" role="button" tabindex="0" aria-label="Open ${esc(a.title)}"><img src="${esc(a.srcID)}" alt="${esc(a.title)}" draggable="false" decoding="async" fetchpriority="low"></div>`;
-            const half = Math.ceil(picks.length / 2);
-            const rows = [picks.slice(0, half), picks.slice(half)];
-            band.innerHTML = rows.map(r => {
-                const set = r.map(tile).join("");
-                return `<div class="marquee-row"><div class="marquee-track">${set}${set}</div></div>`;
-            }).join("");
-            band.querySelectorAll("img").forEach(img => img.addEventListener("error", () => {
-                const t = img.closest(".marquee-tile"); if (t) t.style.display = "none";
-            }, { once: true }));
+            const pool = Array.from(unique.values());
+            if (pool.length < 2) return;
 
-            const imgs = Array.from(band.querySelectorAll("img"));
-            Promise.race([
-                Promise.all(imgs.map(i => i.decode().catch(() => {}))),
-                new Promise(r => setTimeout(r, 3000))
-            ]).then(() => band.classList.add("is-running"));
+            // Shuffle so companies are mixed, then give each row its own half.
+            for (let i = pool.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [pool[i], pool[j]] = [pool[j], pool[i]];
+            }
+            const half = Math.ceil(pool.length / 2);
 
-            if (prefersReducedMotion) return;
-            const rowEls = band.querySelectorAll(".marquee-row");
+            const rows = [pool.slice(0, half), pool.slice(half)].map((items, i) => {
+                const el = document.createElement("div");
+                el.className = "marquee-row";
+                if (i === 1) el.dir = "rtl";            // bottom row slides the opposite way
+                const track = document.createElement("div");
+                track.className = "marquee-track";
+                el.appendChild(track);
+                band.appendChild(el);
+                return { el, track, items, next: 0, offset: 0, loading: false, speed: i ? 32 : 40, sign: i ? 1 : -1 };
+            });
+
+            // Reduced motion: no sliding, just a strip the visitor can scroll.
+            if (prefersReducedMotion) {
+                rows.forEach(row => {
+                    row.el.dir = "ltr";
+                    row.items.forEach(a => {
+                        const img = new Image();
+                        img.loading = "lazy";
+                        img.src = a.srcID;
+                        row.track.appendChild(makeTile(a, img));
+                    });
+                });
+                band.classList.add("is-running");
+                return;
+            }
+
+            // Only enough tiles to cover the screen exist at once; images load just before they slide in.
+            function fill(row) {
+                if (row.loading || !row.items.length) return;
+                if (row.track.offsetWidth - row.offset > row.el.offsetWidth + 400) {
+                    band.classList.add("is-running");
+                    return;
+                }
+                row.loading = true;
+                const a = row.items[row.next];
+                row.next = (row.next + 1) % row.items.length;
+                const img = new Image();
+                img.decoding = "async";
+                img.onload = () => { row.track.appendChild(makeTile(a, img)); row.loading = false; fill(row); };
+                img.onerror = () => {
+                    row.items.splice(row.items.indexOf(a), 1);          // skip missing files
+                    row.next = row.items.length ? (row.next + row.items.length - 1) % row.items.length : 0;
+                    row.loading = false;
+                    fill(row);
+                };
+                img.src = a.srcID;
+            }
+
+            let paused = false, visible = true, last = 0;
+            if (window.matchMedia("(hover: hover)").matches) {
+                band.addEventListener("mouseenter", () => { paused = true; });
+                band.addEventListener("mouseleave", () => { paused = false; });
+            }
+            band.addEventListener("focusin", (e) => { if (e.target.matches(":focus-visible")) paused = true; });
+            band.addEventListener("focusout", () => { paused = false; });
+            if ("IntersectionObserver" in window) {
+                new IntersectionObserver(entries => { visible = entries[0].isIntersecting; }).observe(band);
+            }
+
+            function frame(now) {
+                const dt = Math.min((now - last) / 1000, 0.05);
+                last = now;
+                if (visible && band.offsetWidth) {
+                    rows.forEach(row => {
+                        fill(row);
+                        if (paused || !band.classList.contains("is-running")) return;
+                        row.offset += row.speed * dt;
+                        const first = row.track.firstElementChild;
+                        if (first) {
+                            const step = first.offsetWidth + (parseFloat(getComputedStyle(row.track).columnGap) || 0);
+                            // Drop a tile once it has fully left the screen.
+                            if (row.offset >= step && row.track.children.length > 1) { first.remove(); row.offset -= step; }
+                        }
+                        row.track.style.transform = `translate3d(${row.sign * row.offset}px,0,0)`;
+                    });
+                }
+                requestAnimationFrame(frame);
+            }
+            rows.forEach(fill);
+            requestAnimationFrame(frame);
+
+            // Extra sideways drift while the page scrolls.
             let ticking = false, limit = 0;
-            const measure = () => { limit = Math.max(0, Math.abs(parseFloat(getComputedStyle(rowEls[0]).marginLeft)) - 12); };
+            const measure = () => { limit = Math.max(0, Math.abs(parseFloat(getComputedStyle(rows[0].el).marginLeft)) - 12); };
             measure();
             window.addEventListener("resize", measure);
             function update() {
                 const y = Math.min(window.scrollY * 0.35, limit);
-                rowEls.forEach((el, i) => { el.style.transform = `translate3d(${i % 2 ? y : -y}px,0,0)`; });
+                rows.forEach((row, i) => { row.el.style.transform = `translate3d(${i % 2 ? y : -y}px,0,0)`; });
                 ticking = false;
             }
             window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
