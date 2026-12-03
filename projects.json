@@ -43,8 +43,30 @@
     "id": "trendcrafters",
     "organizationName": "Trend Crafters",
     "skillsScope": "Graphic Designer & Video Editor",
-    "shortOverview": "Designing social media campaigns and editing short-form videos for education, finance, tax and sports clients.",
-    "companySection": null,
+    "shortOverview": "Designing social media campaigns, print materials and short-form videos for education, finance, tax, sports, food and healthcare clients.",
+    "companySection": {
+      "name": "Trend Crafters",
+      "workTypeTag": "Company Work",
+      "graphics": [
+        {"title": "Brand Campaign Carousel - 1", "srcID": "Portfolio/Img/Trend Crafters/Trend/Artboard 1.png"},
+        {"title": "Brand Campaign Carousel - 2", "srcID": "Portfolio/Img/Trend Crafters/Trend/Artboard 2.png"},
+        {"title": "Brand Campaign Carousel - 3", "srcID": "Portfolio/Img/Trend Crafters/Trend/Artboard 3.png"},
+        {"title": "Gai Jatra", "srcID": "Portfolio/Img/Trend Crafters/Trend/Gai.png"},
+        {"title": "Janai Purnima", "srcID": "Portfolio/Img/Trend Crafters/Trend/Jannai.png"},
+        {"title": "Krishna Janmashtami", "srcID": "Portfolio/Img/Trend Crafters/Trend/Krishna.png"},
+        {"title": "Gen-Z Martyrs' Day", "srcID": "Portfolio/Img/Trend Crafters/Trend/GenzMartyrs.png"},
+        {"title": "Constitution Day", "srcID": "Portfolio/Img/Trend Crafters/Trend/Sambhidan Diwas.png"},
+        {"title": "Indra Jatra", "srcID": "Portfolio/Img/Trend Crafters/Trend/Indra.png"},
+        {"title": "Vijaya Dashami", "srcID": "Portfolio/Img/Trend Crafters/Trend/Dashain.png"},
+        {"title": "Kukur Tihar", "srcID": "Portfolio/Img/Trend Crafters/Trend/Kukur.png"},
+        {"title": "Laxmi Puja", "srcID": "Portfolio/Img/Trend Crafters/Trend/Laxmi.png"},
+        {"title": "Bhai Tika", "srcID": "Portfolio/Img/Trend Crafters/Trend/Bhaitika.png"},
+        {"title": "Chhath Puja", "srcID": "Portfolio/Img/Trend Crafters/Trend/Chhath.png"},
+        {"title": "Hiring Announcement", "srcID": "Portfolio/Img/Trend Crafters/Trend/Vacancy.png"}
+      ],
+      "videos": [],
+      "motion": []
+    },
     "clients": [
     {
       "name": "Success Education and Visa Services Gold Coast",
@@ -219,6 +241,89 @@
   {"title": "Tax & Accounting Reel", "srcID": "https://www.youtube.com/embed/_BufOWgf62U"},
   {"title": "Tax & Accounting Reel", "srcID": "https://www.youtube.com/embed/TNkjMNsAqFI"}
 ],
+      "motion": []
+    },
+    {
+      "name": "The Burleigh Cafe",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (1).jpg"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (2).jpg"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (3).jpg"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (4).jpg"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (5).jpg"},
+        {"title": "Swipe Carousel - 1", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (1).png"},
+        {"title": "Swipe Carousel - 2", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (2).png"},
+        {"title": "Swipe Carousel - 3", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (3).png"},
+        {"title": "Coffee & Drinks", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (4).png"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (5).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (6).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (7).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (8).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (9).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (10).png"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (11).png"},
+        {"title": "Creative Food Post", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (12).png"},
+        {"title": "Coffee & Drinks", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (13).png"},
+        {"title": "Food Promotion", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (14).png"}
+      ],
+      "videos": [],
+      "motion": []
+    },
+    {
+      "name": "Queensford College",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Course Promotion", "srcID": "Portfolio/Img/Queensford College/Queens (1).jpg"},
+        {"title": "Course Promotion", "srcID": "Portfolio/Img/Queensford College/Queens (2).jpg"},
+        {"title": "Course Promotion", "srcID": "Portfolio/Img/Queensford College/Queens (3).jpg"},
+        {"title": "Educator Superpowers - 1", "srcID": "Portfolio/Img/Queensford College/Queens (1).png"},
+        {"title": "Educator Superpowers - 2", "srcID": "Portfolio/Img/Queensford College/Queens (2).png"},
+        {"title": "Educator Superpowers - 3", "srcID": "Portfolio/Img/Queensford College/Queens (3).png"},
+        {"title": "Educator Superpowers - 4", "srcID": "Portfolio/Img/Queensford College/Queens (4).png"},
+        {"title": "Educator Superpowers - 5", "srcID": "Portfolio/Img/Queensford College/Queens (5).png"},
+        {"title": "Educator Superpowers - 6", "srcID": "Portfolio/Img/Queensford College/Queens (6).png"},
+        {"title": "Educator Superpowers - 7", "srcID": "Portfolio/Img/Queensford College/Queens (7).png"},
+        {"title": "Student Activities - 1", "srcID": "Portfolio/Img/Queensford College/Queens (8).png"},
+        {"title": "Student Activities - 2", "srcID": "Portfolio/Img/Queensford College/Queens (9).png"},
+        {"title": "Student Activities - 3", "srcID": "Portfolio/Img/Queensford College/Queens (10).png"},
+        {"title": "Student Activities - 4", "srcID": "Portfolio/Img/Queensford College/Queens (11).png"},
+        {"title": "Course Promotion", "srcID": "Portfolio/Img/Queensford College/Queens (12).png"},
+        {"title": "Course Promotion", "srcID": "Portfolio/Img/Queensford College/Queens (13).png"},
+        {"title": "Trainer Spotlight", "srcID": "Portfolio/Img/Queensford College/Queens (16).png"},
+        {"title": "Campus Celebration", "srcID": "Portfolio/Img/Queensford College/Queens (17).png"},
+        {"title": "Hiring Announcement", "srcID": "Portfolio/Img/Queensford College/Queens (18).png"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Queensford College/Queens (4).jpg", "group": "Printing Materials"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Queensford College/Queens (5).jpg", "group": "Printing Materials"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Queensford College/Queens (14).png", "group": "Printing Materials"},
+        {"title": "Promotional Flyer", "srcID": "Portfolio/Img/Queensford College/Queens (15).png", "group": "Printing Materials"}
+      ],
+      "videos": [],
+      "motion": []
+    },
+    {
+      "name": "MediQuest Diagnostics",
+      "workTypeTag": "Client Campaign",
+      "graphics": [
+        {"title": "Body Fat Awareness - 1", "srcID": "Portfolio/Img/Mediquest/Mediquest (1).png"},
+        {"title": "Body Fat Awareness - 2", "srcID": "Portfolio/Img/Mediquest/Mediquest (2).png"},
+        {"title": "Body Fat Awareness - 3", "srcID": "Portfolio/Img/Mediquest/Mediquest (3).png"},
+        {"title": "Body Fat Awareness - 4", "srcID": "Portfolio/Img/Mediquest/Mediquest (4).png"},
+        {"title": "Body Fat Awareness - 5", "srcID": "Portfolio/Img/Mediquest/Mediquest (5).png"},
+        {"title": "Body Fat Awareness - 6", "srcID": "Portfolio/Img/Mediquest/Mediquest (6).png"},
+        {"title": "Dashain Health Package - 1", "srcID": "Portfolio/Img/Mediquest/Mediquest (7).png"},
+        {"title": "Dashain Health Package - 2", "srcID": "Portfolio/Img/Mediquest/Mediquest (8).png"},
+        {"title": "Dashain Health Package - 3", "srcID": "Portfolio/Img/Mediquest/Mediquest (9).png"},
+        {"title": "Dashain Health Package - 4", "srcID": "Portfolio/Img/Mediquest/Mediquest (10).png"},
+        {"title": "Festive Greetings", "srcID": "Portfolio/Img/Mediquest/Mediquest (11).png"},
+        {"title": "Festive Greetings", "srcID": "Portfolio/Img/Mediquest/Mediquest (13).png"},
+        {"title": "Invitation Card", "srcID": "Portfolio/Img/Mediquest/Mediquest (12).png", "group": "Printing Materials"}
+      ],
+      "videos": [
+        {"title": "Health Awareness Reel", "srcID": "https://www.youtube.com/embed/bRlft9sgQBU"},
+        {"title": "Health Awareness Reel", "srcID": "https://www.youtube.com/embed/qdfAaNspCYo"},
+        {"title": "Health Awareness Reel", "srcID": "https://www.youtube.com/embed/-bmJKR4TCgk"}
+      ],
       "motion": []
     }
     ]

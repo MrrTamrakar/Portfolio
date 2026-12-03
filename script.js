@@ -130,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
             timeline: "Aug 2026 – Present",
             achievements: [
                 "Designing social media posts, festive greetings and campaign graphics.",
-                "Editing short-form reels for four clients.",
+                "Editing short-form reels for five clients.",
                 "Producing print materials such as flyers and banners, and supporting campaigns."
             ],
             letterAsset: null
