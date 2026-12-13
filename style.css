@@ -457,3 +457,20 @@ button, .nav-route, .org-card, .marquee-tile, .graphic-media-box { touch-action:
 
 /* Horizontal videos take two columns so they stay a comfortable size */
 .works-grid-layout:has(.yt-box) .is-landscape { grid-column: span 2; }
+
+/* ---------- Quick contact (WhatsApp + email) ---------- */
+.quick-contact { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line-strong); max-width: 32rem; }
+.quick-contact-lead { color: var(--muted); margin-bottom: 0.9rem; }
+.quick-contact-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.quick-btn { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; font-size: 0.95rem; font-weight: 600; text-decoration: none; padding: 0.65rem 1.25rem; border-radius: 999px; transition: background-color var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out), transform var(--t-fast) var(--ease-out); }
+.quick-btn:active { transform: scale(0.97); transition-duration: var(--t-press); }
+.quick-btn--whatsapp { background: #25d366; color: #062b14; }
+.quick-btn--whatsapp:hover { background: #3be07a; }
+@media (max-width: 600px) { .quick-btn { flex: 1 1 100%; justify-content: center; } }
+
+/* ---------- Floating WhatsApp button ---------- */
+.wa-float { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 90; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #062b14; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); transition: transform var(--t-fast) var(--ease-out), background-color var(--t-fast) var(--ease-out); }
+.wa-float svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.wa-float:hover { background: #3be07a; transform: scale(1.06); }
+.wa-float:active { transform: scale(0.96); }
+body.intro-lock .wa-float { display: none; }
