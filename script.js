@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Editing short-form reels for five clients.",
                 "Producing print materials such as flyers and banners, and supporting campaigns."
             ],
-            letterAsset: null
+            letterAsset: { path: "assets/trendcrafters_letter.jpg", label: "View Trend Crafters Experience Letter" }
         },
         kaji: {
             title: "Kaji Production",
