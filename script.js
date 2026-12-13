@@ -127,7 +127,7 @@ document.addEventListener("DOMContentLoaded", () => {
         trendcrafters: {
             title: "Trend Crafters",
             role: "Graphic Designer & Video Editor",
-            timeline: "Aug 2026 – Present",
+            timeline: "Aug 2026 – Dec 2026",
             achievements: [
                 "Designing social media posts, festive greetings and campaign graphics.",
                 "Editing short-form reels for five clients.",
