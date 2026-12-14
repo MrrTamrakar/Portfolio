@@ -72,6 +72,15 @@
     },
     "clients": [
     {
+      "name": "Barsha Siwakoti",
+      "workTypeTag": "Individual Project",
+      "graphics": [],
+      "videos": [
+        {"title": "Why I Became a Part of MediQuest", "srcID": "https://www.youtube.com/embed/y-ZdcMxxKvY"}
+      ],
+      "motion": []
+    },
+    {
       "name": "Success Education and Visa Services Gold Coast",
       "workTypeTag": "Client Campaign",
       "graphics": [
@@ -274,7 +283,9 @@
         {"title": "Coffee & Drinks - 2", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (13).png"},
         {"title": "Food Promotion - 8", "srcID": "Portfolio/Img/The Burliegh Cafe/Burliegh (14).png"}
       ],
-      "videos": [],
+      "videos": [
+        {"title": "Cafe Showcase Reel", "srcID": "https://www.youtube.com/embed/vCTF0ClmtP8"}
+      ],
       "motion": []
     },
     {
